@@ -1,0 +1,2 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q2,baseline_naive,persons_without_substantive_occupation,no_occupation_tuple,,6779,

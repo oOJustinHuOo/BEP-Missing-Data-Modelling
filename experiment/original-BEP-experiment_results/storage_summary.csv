@@ -1,0 +1,4 @@
+schema_name,total_bytes,heap_bytes,index_bytes,table_count
+eindhoven_baseline,10240000,6578176,3407872,7
+eindhoven_option1,19857408,12402688,7127040,11
+eindhoven_option2,32563200,17956864,13590528,38

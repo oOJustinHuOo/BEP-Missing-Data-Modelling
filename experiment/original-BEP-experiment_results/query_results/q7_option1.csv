@@ -1,0 +1,3 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q7,option1,persons,missing,,7655,
+Q7,option1,persons,recorded,,13713,

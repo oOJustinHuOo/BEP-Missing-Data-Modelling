@@ -1,0 +1,7 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q1,option1,avg_children_per_parent,father,,2.431802,
+Q1,option1,avg_children_per_parent,mother,,2.407605,
+Q1,option1,max_children_per_parent,father,,21,
+Q1,option1,max_children_per_parent,mother,,21,
+Q1,option1,parent_identifier_count,father,,5572,
+Q1,option1,parent_identifier_count,mother,,5628,

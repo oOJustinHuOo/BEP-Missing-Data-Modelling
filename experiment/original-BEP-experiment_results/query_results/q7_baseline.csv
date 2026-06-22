@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q7,baseline,persons,missing_birthplace,,7655,
+Q7,baseline,persons,recorded_matched_birthplace,,13713,
+Q7,baseline,persons,recorded_unresolved_birthplace,,0,

@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q10,baseline_naive,children_considered,source_literal_parents_and_occupations,,14589,
+Q10,baseline_naive,children_same_as_parent,source_literal_parents_and_occupations,,4488,
+Q10,baseline_naive,percentage_same_as_parent,source_literal_parents_and_occupations,,30.762904,

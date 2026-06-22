@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q4,option2,avg_individuals_per_household,recorded_households_only,,8.207753,
+Q4,option2,household_identifier_count,recorded_households_only,,1651,
+Q4,option2,max_individuals_per_household,recorded_households_only,,23,

@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q10,option2,children_considered,recorded_parents_and_occupations,,6283,
+Q10,option2,children_same_as_parent,recorded_parents_and_occupations,,1482,
+Q10,option2,percentage_same_as_parent,recorded_parents_and_occupations,,23.587458,

@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q4,baseline,avg_individuals_per_household,hid_grouping,,12.394432,
+Q4,baseline,household_identifier_count,hid_grouping,,1724,
+Q4,baseline,max_individuals_per_household,hid_grouping,,5924,

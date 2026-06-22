@@ -1,0 +1,3 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q5,option2,average_most_recent_literacy_rate,latest_literacy_record_per_person,,0.749774,
+Q5,option2,persons_with_literacy_record,latest_literacy_record_per_person,,7733,

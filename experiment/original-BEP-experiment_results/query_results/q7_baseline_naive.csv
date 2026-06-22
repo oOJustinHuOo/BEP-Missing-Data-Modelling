@@ -1,0 +1,2 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q7,baseline_naive,persons,recorded_matched_birthplace,,13713,

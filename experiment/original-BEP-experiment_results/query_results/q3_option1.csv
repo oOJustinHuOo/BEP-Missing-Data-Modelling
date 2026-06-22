@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q3,option1,persons_without_valid_death_date,invalid,,21,
+Q3,option1,persons_without_valid_death_date,missing,,14244,
+Q3,option1,persons_without_valid_death_date,partial,,9,

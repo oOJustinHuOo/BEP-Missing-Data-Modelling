@@ -1,0 +1,1509 @@
+standard_occupation_id,st_occupation,giele,tulder,egp
+1,Aanbrandster,424,534,2322
+2,Aannemer,211,207,2311
+3,Aannemer bouwvakarbeider,211,207,2311
+4,Aannemer metselaar,211,207,2311
+5,Aannemer timmerman,211,207,2311
+6,Aanspreker,415,510,1322
+7,Aardewerker,423,535,2322
+8,Aardewerkster,423,535,2322
+9,Accountant,100,212,1112
+10,Adjudant gevangenis,223,440,1322
+11,Adjudant onderofficier,223,341,1221
+12,Adjunct accountant belastingen,221,301,1222
+13,Adjunct commies,221,301,1222
+14,Adjunct commies belastingen,221,301,1222
+15,Adjunct commies secretarie,221,301,1222
+16,Adjunct directeur,221,203,2221
+17,Administrateur,100,213,1122
+18,Administrateur Burg.Armbestuur,100,213,1122
+19,Administrateur fabriek,100,305,1122
+20,Administrateur Gemeentewerken,100,213,1122
+21,Administrateur Philips,100,305,1122
+22,Advocaat,100,102,1112
+23,Afdelingschef,223,332,1221
+24,Afdelingschef Philips,223,332,1221
+25,Afsnijder glasfabriek,424,534,2322
+26,Aftikker,424,542,2322
+27,Aftrekster,424,542,2322
+28,Agent,221,445,1222
+29,Agent bode,221,445,1222
+30,Agent dagblad,221,445,1222
+31,Agent expeditiekantoor,221,445,1222
+32,Agent handelsman,221,445,1222
+33,Agent in tabak,211,352,1212
+34,Agent levensverzekeringen,221,445,1222
+35,Agent spaar en voorschotbank,221,445,1222
+36,Agent van politie,223,439,1222
+37,Akkerbouwer,300,450,3312
+38,Akkerbouwersmeid,423,523,3322
+39,Akkerbouwster,300,450,3312
+40,Amanuensis,221,452,1222
+41,Ambtenaar,221,301,1222
+42,Ambtenaar Raad van Arbeid,221,301,1222
+43,Ambtenaar spoorwegen,221,301,1222
+44,Ambtenaar ter secretarie,221,301,1222
+45,Ambtenaar vakbond,221,301,1222
+46,Ambtenaar 1e klas Gem.werken,221,301,1222
+47,Apotheekster,100,108,2112
+48,Apotheker,100,108,2112
+49,Apothekersassistent,415,562,2322
+50,Apothekersbediende,415,562,2322
+51,Apothekersleerling,415,562,2222
+52,Appreteerder,412,536,2322
+53,Appreteur,412,536,2322
+54,Arbeider,424,534,2322
+55,Arbeider Bruning,424,548,2322
+56,Arbeider cooperatieve bakkerij,422,534,2322
+57,Arbeider drukkerij,424,534,2322
+58,Arbeider electricien,412,405,2222
+59,Arbeider gasfabriek,424,534,2322
+60,Arbeider gemeente,422,539,2322
+61,Arbeider glasfabriek,424,535,2322
+62,Arbeider gloeilampenfabriek,424,534,2322
+63,Arbeider goederenloods spoorw,422,513,2322
+64,Arbeider graanhandelaar,422,539,3322
+65,Arbeider houtzagerij,424,534,2322
+66,Arbeider kistenfabriek,424,548,2322
+67,Arbeider lakenwever,412,539,2322
+68,Arbeider leerlooierij,411,536,2322
+69,Arbeider linnenfabriek,424,536,2322
+70,Arbeider lucifersfabriek,424,534,2322
+71,Arbeider Philips,424,534,2322
+72,Arbeider Picus,424,548,2322
+73,Arbeider reinigingsdienst,422,539,2322
+74,Arbeider remmer,422,606,2322
+75,Arbeider rijkstelefoon,422,539,2322
+76,Arbeider schoenenfabriek,424,536,2322
+77,Arbeider sigarenfabriek,424,543,2322
+78,Arbeider sigarenkistenfabriek,424,548,2322
+79,Arbeider spoorwegen,422,513,2322
+80,Arbeider steenfabriek,424,535,2322
+81,Arbeider strohulzenfabriek,424,548,2322
+82,Arbeider tabakskerverij,424,542,2322
+83,Arbeider telegrafist,221,338,2222
+84,Arbeider tramwegmaatschappij,422,513,2322
+85,Arbeider wasserij,422,616,2322
+86,Arbeider weverij,424,536,2322
+87,Arbeider wolfabriek,424,536,2322
+88,Arbeidster,424,534,2322
+89,Arbeidster gloeilampenfabriek,424,534,2322
+90,Arbeidster luciferfabriek,424,534,2322
+91,Architect,100,123,1112
+92,Arts,100,108,1112
+93,Asphalteur,422,626,2322
+94,Aspirant landmeter,221,453,1222
+95,Assistent apotheker,415,562,2222
+96,Assistent fotograaf,415,564,2322
+97,Assistent gloeilampenfabriek,415,563,2322
+98,Assistent posterijen,415,453,1322
+99,Assistent spoorwegen,415,453,2322
+100,Assistente,415,562,1322
+101,Assuradeur,221,122,1212
+102,Autobewaker,415,611,1322
+103,Autogeenlasser,414,407,2222
+104,Autohandelaar,211,352,2212
+105,Automonteur,411,404,2222
+106,Autoverhuurder,211,430,2212
+107,Azijnfabrikant,211,208,2211
+108,Baakster,221,527,2312
+109,Baanwachter,223,506,1322
+110,Baas,223,441,2321
+111,Baas appreteerder,223,441,2321
+112,Baas gasfitter,223,441,2321
+113,Baas gloeilampenfabriek,223,441,2321
+114,Bakenmeester,223,506,2222
+115,Baker,221,527,1312
+116,Bakker,211,469,2312
+117,Bakker winkelier,211,469,2312
+118,Bakkersknecht,415,571,2322
+119,Bakkersleerling,415,571,2322
+120,Bakster,211,469,2312
+121,Bankbeambte,221,453,1322
+122,Bankbediende,415,453,1322
+123,Banketbakker,211,469,2312
+124,Banketbakkersleerling,415,571,2322
+125,Bankwerker,412,404,2222
+126,Bankwerker scheepstimmerman,412,404,2222
+127,Barbier,211,435,2212
+128,Barbiersknecht,415,564,2322
+129,Beambte Centraal Woningbeheer,221,453,1322
+130,Beambte spoorwegen,221,453,1322
+131,Bediende,415,563,2322
+132,Bedrijfleidster,223,332,2221
+133,Bedrijfschef,223,332,2221
+134,Bedrijfsleider,223,332,2221
+135,Bedrijfsleider broodbakkerij,223,332,2221
+136,Beeldhouwer,222,300,1212
+137,Beeldhouwersknecht,415,579,2322
+138,Beenhouwer,211,468,2312
+139,Behanger,413,417,2312
+140,Behanger naaister,413,417,2312
+141,Behanger stoffeerder,413,417,2312
+142,Belastingambtenaar,221,301,1222
+143,Benenzager knopenfabriek,412,468,2322
+144,Bergwerker,424,554,2322
+145,Besteller,415,601,1322
+146,Besteller van Gend en Loos,415,601,1322
+147,Betonarbeider,413,415,2322
+148,Betonbewerker,413,415,2322
+149,Betonwerker,413,415,2322
+150,Bevolkingsagent,221,445,1322
+151,Bewaarder der hypotheken,221,305,1212
+152,Bezembinder,213,545,2312
+153,Bezembindster,213,545,2312
+154,Bezorger,415,601,2322
+155,Bierbottelaar,211,208,2211
+156,Bierbrouwer,211,208,2211
+157,Bierbrouwersknecht,424,576,2322
+158,Bierhuishouder,211,434,2312
+159,Bierhuishoudster,211,434,2312
+160,Blaaster,412,535,2322
+161,Blankers,0,0,2322
+162,Blauwverver,412,463,2322
+163,Bleekster,412,463,2322
+164,Bleker,412,463,2322
+165,Blekersknecht,424,578,2322
+166,Blikslager,411,408,2222
+167,Bloemist,300,473,2312
+168,Bloemkweker,300,451,3312
+169,Bode,221,445,1322
+170,Bode RK Volksbond,221,445,1322
+171,Boek en steendrukker,411,458,2212
+172,Boekbinder,411,459,2212
+173,Boekdrukker,411,458,2212
+174,Boekhandelaar,211,349,2212
+175,Boekhouder,221,301,1222
+176,Boekhouder Ehv gezinsstichting,221,301,1222
+177,Boekhouder Mignot,221,301,1222
+178,Boekhouder winkelier,221,301,1222
+179,Boekhoudster,221,301,1222
+180,Boer,300,450,3312
+181,Boerenarbeider,423,523,3322
+182,Boerendagloner,423,619,3322
+183,Boerendienstknecht,423,523,3322
+184,Boerenknecht,423,523,3322
+185,Boerin,300,450,3312
+186,Bomer,413,557,2322
+187,Bontbewerker,213,464,2322
+188,Bontscheerder,213,464,2322
+189,Bontwerker,213,461,2322
+190,Bontwever,213,464,2322
+191,Boodschapmeisje,415,601,2322
+192,Boodschappenloper,415,601,2322
+193,Boomkweker,300,451,3312
+194,Boomsnoeier,423,523,3322
+195,Bootwerker,422,605,2322
+196,Borduurder,213,462,2322
+197,Borduurster,213,462,2322
+198,Borstelfabrikant,211,208,2211
+199,Borstelmaker,411,545,2312
+200,Bosarbeider,423,523,3322
+201,Bosjesmaakster,424,534,2322
+202,Bosjesmaker,424,534,2322
+203,Boswachter,221,438,3322
+204,Boutenmaker,412,537,2322
+205,Boutenpakker,424,534,2322
+206,Bouweres,300,450,3312
+207,Bouweresse,300,450,3312
+208,Bouwknecht,423,523,3322
+209,Bouwkundig opzichter,223,332,2221
+210,Bouwkundig tekenaar,221,304,1222
+211,Bouwkundige,100,230,1122
+212,Bouwman,300,450,3312
+213,Bouwman burgemeester,300,450,3212
+214,Bouwman schout,300,450,3212
+215,Bouwman secretaris,300,450,3212
+216,Bouwmansarbeider,300,450,3322
+217,Bouwmansarbeider,423,523,3322
+218,Bouwmansknecht,423,523,3322
+219,Bouwmeester,223,332,2221
+220,Bouwmeid,423,523,3322
+221,Bouwster,300,450,3312
+222,Bouwvakarbeider,413,415,2322
+223,Bouwvrouw,300,450,3312
+224,Brandstoffenhandelaar,211,352,2212
+225,Brandweerman,223,439,1222
+226,Breister,412,561,2322
+227,Brievenbesteller,415,515,1322
+228,Brievenfacteur,415,515,1322
+229,Brievengaarder,415,515,1322
+230,Brigadier,223,438,1321
+231,Broeder,100,120,1222
+232,Brood- en banketbakker,211,469,2312
+233,Broodbakker,211,469,2312
+234,Broodbakker en winkelier,211,469,2312
+235,Broodbezorger,211,469,2322
+236,Broodslijter,211,469,2322
+237,Broodzager,415,571,2322
+238,Brouwer,211,208,2211
+239,Brouwersknecht,424,576,2322
+240,Brugjesmaker,412,537,2322
+241,Brugwachter,223,506,1322
+242,Buffetjuffrouw,415,622,2322
+243,Bukskinwever,213,464,2322
+244,Burgemeester,100,113,1211
+245,Burgemeester en bouwman,100,113,1211
+246,Burgemeester te Woensel,100,113,1211
+247,Burgemeester van Strijp,100,113,1211
+248,Cafehouder,211,434,2312
+249,Cafehoudster,211,434,2312
+250,Cafehoudster landbouwster,211,434,2312
+251,Calceuse,221,305,2222
+252,Cassiere,415,564,2322
+253,Chapculier,213,462,2312
+254,Chauffeur,422,606,1322
+255,Chef,223,332,1221
+256,Chef bevolkingsagent,223,332,1221
+257,Chef bevolkingsregister,223,332,1221
+258,Chef electricien,223,332,2221
+259,Chef electriteitcentrale,223,332,2221
+260,Chef fabrieksarbeider,223,332,2221
+261,Chef gemeentereiniging,223,332,2221
+262,Chef ladingmeester,223,332,2221
+263,Chef magazijn,223,331,2321
+264,Chef manifacturenzaak,223,332,2221
+265,Chef monteur,223,332,2221
+266,Chef onderwijs Philips,223,332,1221
+267,Chef reclameschilder,223,332,2221
+268,Chef Singermaatschappij,223,332,2221
+269,Chef tramwegmaatschappij,223,332,2221
+270,Chef winkel,223,332,2221
+271,Chirurgijn,100,108,1212
+272,Cipier,223,440,1322
+273,Coiffeur,211,435,2212
+274,Colporteur,415,601,1322
+275,Commies,221,301,1222
+276,Commies belastingen,221,301,1222
+277,Commies Raad v Arbeid,221,301,1222
+278,Commies spoorwegen,221,301,1222
+279,Commissionair,100,206,1212
+280,Concierge,415,505,1322
+281,Concierge gemeentehuis,415,505,1322
+282,Conducteur,415,512,1222
+283,Conducteur spoorwegen,415,512,1222
+284,Constructiebankwerker,414,404,2222
+285,Controleur,223,301,2222
+286,Controleur brandstoffen comm,223,441,2321
+287,Controleur fabriek,223,441,2321
+288,Controleur gasfabriek,223,441,2321
+289,Controleur machine,223,441,2321
+290,Controleur machinefabriek,223,441,2321
+291,Controleur Philips,223,441,2321
+292,Controleur sigarettenfabriek,223,441,2321
+293,Controleuse,223,441,2321
+294,Cordonnier,411,467,2312
+295,Corrector,221,306,1222
+296,Correspondent,100,206,1212
+297,Corsettenmaker,213,461,2312
+298,Corveeer,422,618,1323
+299,Costumiere,213,461,2312
+300,Coupeur,211,435,2212
+301,Coupeuse,211,435,2212
+302,Cultivateur,300,450,3312
+303,Daggelder,421,619,3322
+304,Dagloner,423,619,3322
+305,Dagloonster,423,619,3322
+306,Dagmeisje,415,618,2322
+307,Dakdekker,413,418,2312
+308,Damastwever,412,536,2222
+309,Dansleraar,221,215,1212
+310,Dekbewerker,424,542,2322
+311,Dekoplegger,424,542,2322
+312,Dekoplegster,424,542,2322
+313,Deksorteerder,424,542,2322
+314,Deksorteerster,424,542,2322
+315,Depothoudster,211,331,2312
+316,Deurwaarder,221,309,1222
+317,Diakoon,100,120,1121
+318,Diamantbewerker,412,401,2222
+319,Diamantboorder,412,401,2222
+320,Diamantslijper,412,401,2222
+321,Diamantwerker,412,401,2222
+322,Dienstbode,415,524,3322
+323,Dienster,415,524,2322
+324,Dienstknecht,415,524,3322
+325,Dienstmaagd,415,524,2322
+326,Dienstmeid,415,618,3322
+327,Dienstmeisje,415,618,2322
+328,Directeur,100,207,1211
+329,Directeur belastingen,100,122,1211
+330,Directeur Franse kostschool,100,203,1111
+331,Directeur geneeskundige dienst,100,203,1111
+332,Directeur leerlooierij,100,207,1211
+333,Directeur luciferfabriek,100,207,1211
+334,Directeur postkantoor,100,203,1211
+335,Directeur sigarenkistenfabriek,100,207,1211
+336,Directeur stoomwasserij,100,207,1211
+337,Directeur weverij,100,207,1211
+338,Directrice stoomwasserij,100,207,1211
+339,Dokter,100,108,1112
+340,Domestique culture,300,451,3312
+341,Doosjesplakster,424,548,2322
+342,Doosjesvuller,424,534,2322
+343,Doosjesvulster,424,534,2322
+344,Doosjesvulster luciferfabriek,424,534,2322
+345,Dopper,424,534,2322
+346,Dopster,424,534,2322
+347,Dozenmaakster,424,548,2322
+348,Draadbewerker,424,537,2322
+349,Draadknipster Philips,424,537,2322
+350,Draadnagelfabrikant,211,208,2211
+351,Draadtrekker,424,537,2322
+352,Draadtrekster,424,537,2322
+353,Draaier,411,411,2222
+354,Dragonder,425,613,1322
+355,Drankslijter,211,434,2312
+356,Droogscheerder,412,536,2322
+357,Drukker,411,458,2212
+358,Eierhandelaar,211,487,2312
+359,Electricien,412,402,2222
+360,Electricien PNEM,412,402,2222
+361,Electromonteur,412,402,2222
+362,Electrotechnicus,100,230,2122
+363,Etaleur,222,300,2222
+364,Ex-majoor,101,112,1121
+365,Expedi	nt,211,314,2211
+366,Expediteur,211,314,2211
+367,Expeditieknecht,415,579,2322
+368,Exploitant bioscoop,211,433,2212
+369,Fabricagechef ijscofabriek,223,332,2221
+370,Fabrieksarbeider,424,534,2322
+371,Fabrieksarbeider gasfabriek,424,534,2322
+372,Fabrieksarbeider lampenfabriek,424,534,2322
+373,Fabrieksarbeider pakkersknecht,424,534,2322
+374,Fabrieksarbeider Philips,424,534,2322
+375,Fabrieksarbeider stoker,424,537,2322
+376,Fabrieksarbeider tabaksbewerke,424,534,2322
+377,Fabrieksarbeider tapper,424,534,2322
+378,Fabrieksarbeider textiel,424,536,2322
+379,Fabrieksarbeidster,424,534,2322
+380,Fabrieksbaas,223,441,2321
+381,Fabrieksdirecteur,100,207,2211
+382,Fabrieksknecht,424,534,2322
+383,Fabrieksmachinist,412,403,2222
+384,Fabrieksmeester,223,400,2221
+385,Fabrieksmeesterknecht,414,441,2321
+386,Fabrieksopzichter,223,332,2221
+387,Fabriekswerker,424,534,2322
+388,Fabriekswerkster,424,534,2322
+389,Fabrikant,211,208,2211
+390,Fabrikant banden,211,208,2211
+391,Fabrikant gloeilampen,211,208,2211
+392,Fabrikant kisten,211,208,2211
+393,Fabrikant koopman,211,208,2211
+394,Fabrikant laken,211,208,2211
+395,Fabrikant lampenkappen,211,208,2211
+396,Fabrikant linnenmanifactuur,211,208,2211
+397,Fabrikant manifacturen,211,208,2211
+398,Fabrikant schoenen,211,208,2211
+399,Fabrikant sigaren,211,208,2211
+400,Fabrikant wollenstoffen,211,208,2211
+401,Facteur,415,515,1322
+402,Facturiste,415,515,1322
+403,Fietsenbewaarder,415,611,2322
+404,Fileuse,412,536,2322
+405,Filiaalhouder,211,477,2322
+406,Filiaalhoudster,211,477,2322
+407,Fitter,414,407,2222
+408,Flanelweefster,412,536,2322
+409,Flanelwever,412,536,2322
+410,Flankeur,425,613,1322
+411,Fotograaf,211,349,2212
+412,Fouragehandelaar,211,486,2312
+413,Frater onderwijzer,221,215,1221
+414,Friseuse,211,435,2212
+415,Fruithandelaar,211,488,2312
+416,Fruitkoopman,211,488,2312
+417,Fuselier,425,613,1322
+418,Galvaniseur,412,537,2322
+419,Garagechef,223,441,2321
+420,Garagehouder,211,332,2211
+421,Garenbleker,412,536,2322
+422,Gareningeefster,412,536,2322
+423,Garenrijgster,412,536,2322
+424,Garenspoelster,412,536,2322
+425,Garensterker,412,536,2322
+426,Garenuitgeefster,412,536,2322
+427,Gasfitter baas,414,407,2222
+428,Gasstoker,422,538,2322
+429,Geen,900,900,0
+430,Geldophaler,415,601,1322
+431,Gemeenteambtenaar,221,301,1222
+432,Gemeentearbeider,422,626,2322
+433,Gemeentearbeider stoker,422,538,2322
+434,Gemeentebode,415,505,1322
+435,Gemeenteontvanger,100,212,1221
+436,Gemeentesekretaris,100,118,1221
+437,Gemeenteveldwachter,223,438,1322
+438,Gemeentewerker,422,626,2322
+439,Gemeentewerkman,422,626,2322
+440,Genees- en verloskundige,100,108,1112
+441,Geneesheer,100,108,1112
+442,Geneeskundige,100,108,1112
+443,Gepensioneerd,901,901,1222
+444,Gepensioneerd ambtenaar,221,301,1222
+445,Gepensioneerd arbeider spoor,421,513,1322
+446,Gepensioneerd officier,101,226,1121
+447,Gepensioneerd OI militair,425,613,1322
+448,Gepensioneerd onderofficier,223,437,1321
+449,Gepensioneerd postbode,415,515,1322
+450,Gepensioneerd rijksambtenaar,221,301,1222
+451,Gepensioneerd sergeant,223,437,1321
+452,Gereedschapmaker,411,408,2212
+453,Gestichtsbediende,415,527,1322
+454,Getouwsteller,412,536,2322
+455,Geweermaker,412,406,2212
+456,Gezelschapsjuffrouw,221,302,1212
+457,Gipsmaker,412,535,2322
+458,Glasbewerker,412,535,2222
+459,Glasblaaster,412,535,2222
+460,Glasblazer,412,535,2222
+461,Glasinstrumentmaker,412,405,2212
+462,Glasmaker,411,414,2222
+463,Glasmeter,412,535,2322
+464,Glasschilder,213,414,2212
+465,Glasslijper,412,535,2222
+466,Glassmelter,412,535,2322
+467,Glassorteerder,412,535,2322
+468,Glazenwasser,500,503,2322
+469,Gloeilampensorteerster,424,534,2322
+470,Goederenbesteller,415,601,1322
+471,Gomster,412,534,2322
+472,Goud- en zilversmid,213,346,2212
+473,Goudarbeider,213,346,2222
+474,Goudborduurder,213,462,2322
+475,Goudsmid,213,346,2212
+476,Goudsmid winkelier,213,346,2212
+477,Graanhandelaar,211,352,3212
+478,Graanmolenaar,212,336,2212
+479,Graanwerker,422,540,2322
+480,Groente- en fruitwinkelier,211,488,2312
+481,Groentehandelaar,211,488,2312
+482,Groenteknecht,415,564,2322
+483,Groentenkoopman,211,488,2312
+484,Groentenkweker,300,451,3312
+485,Groentenman,211,488,2312
+486,Groententeler,300,451,3312
+487,Groenteventer,500,633,2312
+488,Grofsmid,411,408,2212
+489,Grondarbeider,422,626,2322
+490,Grondarbeider gemeente,422,626,2322
+491,Grondeigenaar,100,121,3212
+492,Grondpolijster,422,626,2322
+493,Grondwerker,422,626,2322
+494,Grondwerker gemeentewerken,422,626,2312
+495,Groothandelaar garen,211,352,2212
+496,Grootindustrieel,100,121,2211
+497,Grossier,211,351,2212
+498,Grossier gedistilleerd,211,351,2212
+499,Grossier manufacturen,211,351,2212
+500,Grouwwerker,422,540,2322
+501,Grutter,211,471,2312
+502,Gymnasiumleerling,100,115,1122
+503,Haarsnijder,211,435,2212
+504,Haltechef,223,506,1321
+505,Hand en zet molenaar,212,336,2212
+506,Handelaar,211,487,2312
+507,Handelaar brandstoffen,211,352,2212
+508,Handelaar lompen en vellen,500,630,2312
+509,Handelaar manufacturen,211,486,2312
+510,Handelaar muziekinstrumenten,211,352,2212
+511,Handelaar tabak,211,352,2212
+512,Handelaarster,211,487,2312
+513,Handelsagent,211,445,1222
+514,Handelsagent correspondent,211,445,1222
+515,Handelsbediende,415,563,2322
+516,Handelscorrespondent,221,206,1212
+517,Handelsreiziger,211,445,2322
+518,Handelsreiziger manufucturen,211,445,2322
+519,Handelsreiziger slijterij,211,445,2322
+520,Handlanger,422,605,2322
+521,Haugelster,412,536,2322
+522,Heel- en verloskundige,100,108,1112
+523,Heel- en vroedmeester,100,108,1112
+524,Helpster laboratorium,415,562,1322
+525,Hengelsmaker lampenfabriek,412,534,2322
+526,Herbergier,211,432,2312
+527,Herbergierster,211,432,2312
+528,Hoedenfabrikant,211,208,2211
+529,Hoedenfabrikante,211,208,2211
+530,Hoedenmaakster,213,462,2312
+531,Hoedenmaker,213,462,2312
+532,Hoedenmakersgast,213,462,2322
+533,Hoefsmid,411,408,2212
+534,Hoefsmid der marechaussee,411,408,1222
+535,Hoepmaker,411,556,2312
+536,Hoofd ener school,221,214,1121
+537,Hoofdagent van politie,223,439,1221
+538,Hoofdbesteller PTT,223,332,1221
+539,Hoofdbode stadhuis,221,332,1221
+540,Hoofdcommies,221,213,1221
+541,Hoofdconducteur,415,332,1221
+542,Hoofdconducteur spoorwegen,223,332,1221
+543,Hoofdgeleider,223,332,1221
+544,Hoofdgeleider spoorwegen,223,332,1221
+545,Hoofdonderwijzer,221,214,1121
+546,Hoofdschakelwachter,223,332,1221
+547,Hoofdverpleger,223,303,1221
+548,Horlogemaker,213,346,2212
+549,Hotelhouder,211,322,2212
+550,Hotelhoudster,211,322,2212
+551,Houtbeitster,411,411,2222
+552,Houtbewerker,411,411,2222
+553,Houtbewerkster,411,411,2222
+554,Houtdraaier,411,411,2222
+555,Houthandelaar,211,352,2212
+556,Houtkoopman,211,351,3212
+557,Houtschaver,411,411,2222
+558,Houtzager,411,572,2322
+559,Hovenier,300,522,3312
+560,Hoveniersknecht,423,522,3322
+561,Huishoudster,415,524,1322
+562,Huisknecht,415,524,1322
+563,Huisknecht V en D,415,524,1322
+564,Huisman,300,450,3312
+565,Huisnaaister,411,560,2322
+566,Huisschilder,413,414,2312
+567,Huisverver,413,414,2312
+568,Huisvrouw,300,450,3312
+569,Hulpassistent,415,453,1322
+570,Hulpassistent laboratorium,415,562,1322
+571,Hulpbesteller,415,601,1322
+572,Hulpbesteller posterijen,415,601,1322
+573,Hulpbode,415,601,1322
+574,Hulpbrievenbesteller,415,601,1322
+575,Hulpcontroleur,415,453,1322
+576,Hulpmonteur,412,404,2322
+577,Hulponderwijzer,221,215,1222
+578,Hulponderwijzeres,221,215,1222
+579,Hulppostkanthoudster,221,477,2322
+580,Hulptuinman,423,522,3322
+581,Huzaar,425,613,1322
+582,IJker van het vaatwerk,221,301,1222
+583,IJkmeester,221,301,1222
+584,IJzerdraaier,412,537,2322
+585,IJzergieter,412,407,2222
+586,IJzerschaver,412,537,2322
+587,IJzerschaver lampenfabriek,412,537,2322
+588,IJzervlechter,412,407,2222
+589,Industrieel,100,121,1211
+590,Ingenieur,100,124,2122
+591,Inpakker,415,604,2322
+592,Insmeltster,424,534,2322
+593,Inspecteur,223,234,1221
+594,Inspecteur boerenleenbank,223,234,1221
+595,Inspecteur der distributiewet,223,234,1221
+596,Inspecteur levensverzekering,223,234,1221
+597,Inspecteur van het LO,223,215,1122
+598,Inspecteur van politie,223,225,1221
+599,Installateur,412,404,2222
+600,Instrumentblazer,412,535,2222
+601,Instrumentmaker,411,405,2212
+602,Isoleur,424,534,2322
+603,Jachtopziener,223,332,3221
+604,Journalist,221,250,1222
+605,Kaarsenmaker,412,553,2312
+606,Kaarssnijder,412,553,2322
+607,Kaashandelaar,211,352,2212
+608,Kalanderhouder,414,458,2322
+609,Kamerbehanger,413,417,2312
+610,Kamerbewaarder,221,301,1222
+611,Kamslager,411,413,2212
+612,Kandidaat consulair,100,102,1122
+613,Kandidaat notaris,100,103,1122
+614,Kanonnier,425,613,1322
+615,Kantbewerker,213,462,2322
+616,Kantonnier,422,626,2322
+617,Kantoorbediende,415,453,1222
+618,Kantoorbediende glasfabriek,415,453,1222
+619,Kantoorbediende Philips,415,453,1222
+620,Kantoorbedrijf,211,332,1221
+621,Kantoorhoudster,211,332,1221
+622,Kantoorklerk,221,455,1322
+623,Kantoorknecht,415,453,1222
+624,Kantoorloper,415,601,1322
+625,Kantoorschoonhoudster,415,618,2322
+626,Kantwerker,213,462,2322
+627,Kantwerkster,213,462,2322
+628,Kapitein,211,220,1211
+629,Kapitein op een vrachtboot,211,220,1211
+630,Kapper,211,435,2212
+631,Karrenlader,422,605,2322
+632,Kartonbewerker,424,548,2322
+633,Kartonwerker,424,548,2322
+634,Kassier,221,305,1222
+635,Kastelein,211,434,2312
+636,Katoenarbeider sigarenmaker,412,536,2322
+637,Katoendrukker,412,463,2312
+638,Katoendrukker koopman,412,463,2312
+639,Katoenspinner,412,536,2322
+640,Katoenwever,412,536,2322
+641,Kellner,415,622,1322
+642,Kermisreiziger,500,632,2312
+643,Ketelmaker,411,408,2212
+644,Kettingscheerder,412,536,2322
+645,Keukenmeid,415,618,2322
+646,Kistenmaker,411,413,2212
+647,Kistenplakster,424,548,2322
+648,Kistenschaver,424,548,2322
+649,Kitterster,412,534,2322
+650,Kitterster lampenfabriek,412,534,2322
+651,Kledenmaker,213,461,2312
+652,Kleedermaker,213,461,2312
+653,Kleerbleker,412,463,2322
+654,Kleermaakster,213,461,2212
+655,Kleermaker,213,461,2212
+656,Kleermaker confectie,213,461,2212
+657,Kleermakermeester,213,461,2321
+658,Kleermakersknecht,411,575,2322
+659,Kleermakersleerling,411,575,2222
+660,Klerk,221,455,1322
+661,Klerk gemeentewerken,221,455,1322
+662,Klerk kadaster,221,455,1322
+663,Klerk krankzinnigengesticht,221,455,1322
+664,Klerk rijksbelastingen,221,455,1322
+665,Klerk telegrafist,221,338,1222
+666,Klerk 1e klas gemeente,221,455,1322
+667,Kleurenverver,412,463,2322
+668,Klompenmaker,411,559,2312
+669,Kloosterbroeder,100,120,1322
+670,Knecht,415,579,2322
+671,Knecht wijnhandel,415,564,2322
+672,Knopendraaier,412,544,2322
+673,Knopenmaker,412,544,2322
+674,Koekbakker,211,469,2312
+675,Koetsier,211,525,1322
+676,Koffiehuishouder,211,434,2312
+677,Koffiehuishoudster,211,434,2312
+678,Kolenhandelaar,211,352,2212
+679,Kolenkruier Philips,422,605,2322
+680,Kolenweegster,415,508,2322
+681,Kolonist,901,901,3211
+682,Koloniste,901,901,3211
+683,Koopman,211,487,2312
+684,Koopman bakkerswaren,211,481,2312
+685,Koopman fruit,211,488,2312
+686,Koopman kaas,211,482,2312
+687,Koopman kalveren,211,351,3212
+688,Koopman lompen,500,630,2312
+689,Koopman manifacturen,211,486,2312
+690,Koopman messen,211,487,2312
+691,Koopman papier,211,351,2212
+692,Koopman portier,211,487,2312
+693,Koopman rijwielen,211,351,2212
+694,Koopman turf,211,351,3212
+695,Koopman vis,211,487,2312
+696,Koopman vis/kaas,211,487,2312
+697,Koopman vishandelaar,211,487,2312
+698,Koopman winkelier,211,487,2312
+699,Koopvrouw,211,487,2312
+700,Koormeester,222,300,1212
+701,Kopergieter,411,407,2222
+702,Koperslager,411,408,2212
+703,Koperslagersleerling,411,408,2222
+704,Korporaal,223,509,1321
+705,Koster,223,510,1222
+706,Koster en organist,223,510,1222
+707,Kostleerling,221,215,1222
+708,Kostschoolhouder,221,214,1212
+709,Kostuumnaaister,213,461,2312
+710,Kousenwever,412,536,2322
+711,Kramer,500,633,2312
+712,Kroeghouder,211,434,2312
+713,Kruidenier,211,471,2312
+714,Kruidenier burgemeester,211,471,2312
+715,Kruideniersbediende,415,564,2322
+716,Kruier,422,605,2322
+717,Kuiper,411,556,2312
+718,Kuipster,411,556,2312
+719,Kunsthandelaar,100,206,1212
+720,Kunstschilder,222,300,1212
+721,Kunstwerktuigfabrikant,211,208,2211
+722,Kwekeling,221,215,1222
+723,Kwekelinge,221,215,1222
+724,Kweker,300,451,3312
+725,Laborant,221,452,1222
+726,Laboratoriumbediende,415,562,1322
+727,Ladingmeester,415,441,2321
+728,Lakendroogscheerder,412,536,2222
+729,Lakenwever,412,464,2322
+730,Lampenbrandster,424,534,2322
+731,Lampengipster,424,534,2322
+732,Lampenist,415,507,2322
+733,Lampenist spoorwegen,415,507,2322
+734,Lampenmaakster,424,534,2322
+735,Lampenmaker,424,534,2322
+736,Lampenpoetster,424,534,2322
+737,Lampensorteerder,424,534,2322
+738,Lampensorteerster,424,534,2322
+739,Lampenspuitster,424,534,2322
+740,Lampenuitgever,424,534,2322
+741,Lampenuitpakster,424,534,2322
+742,Landarbeider,300,450,3322
+743,Landbouwer,300,450,3312
+744,Landbouwer en tuinman,300,450,3312
+745,Landbouwer en wever,300,450,3312
+746,Landbouweres,300,450,3312
+747,Landbouweresse,300,450,3312
+748,Landbouwersknecht,423,523,3322
+749,Landbouwerster,300,450,3312
+750,Landbouwman,300,450,3312
+751,Landbouwmeid,423,523,3322
+752,Landbouwster,300,450,3312
+753,Landbouwster cafehoudster,300,450,3312
+754,Landeigenaar,100,121,3211
+755,Landkoopman,211,205,3212
+756,Landloner,423,619,3322
+757,Landman,300,450,3312
+758,Landmeter,221,230,1222
+759,Lantaarnaansteker,415,507,2322
+760,Lapper,411,408,2322
+761,Leerarbeider,411,466,2322
+762,Leerbereider,411,466,2322
+763,Leerbewerker,411,466,2322
+764,Leerfabrikant,211,208,2211
+765,Leerling,221,215,1222
+766,Leerling Philips,412,572,2222
+767,Leerling-bakker,415,571,2322
+768,Leerling-bakkerij,415,571,2322
+769,Leerling-bankwerker,412,572,2222
+770,Leerling-behanger,413,572,2222
+771,Leerling-coiffeur,411,564,2322
+772,Leerling-etaleur,411,572,2222
+773,Leerling-goudsmid,411,346,2222
+774,Leerling-machinist,412,572,2222
+775,Leerling-monteur,412,572,2222
+776,Leerling-naaister,411,560,2322
+777,Leerling-reclameschilder,411,572,2222
+778,Leerling-schaver,412,572,2222
+779,Leerling-schilder,413,572,2222
+780,Leerling-slager,415,571,2322
+781,Leerling-smid,411,572,2222
+782,Leerling-timmerman,413,572,2222
+783,Leerling-verpleger,415,562,1322
+784,Leerlooier,411,466,2312
+785,Leerlooier fabrieksarbeider,411,466,2322
+786,Leerlooiersknecht,411,573,2322
+787,Leerlooiersleerling,411,573,2322
+788,Leermeester bedrijfsschool,221,215,1222
+789,Leersnijder cafhouder,411,466,2322
+790,Leidekker,413,418,2312
+791,Leraar,100,115,1122
+792,Leraar handelsschool,100,115,1122
+793,Leraar nijverheidsschool,100,115,1122
+794,Letterzetter,414,460,2222
+795,Leurder,500,633,2312
+796,Lichtmatroos,422,500,2322
+797,Lid 2e kamer,100,109,1122
+798,Liftbaas,415,609,2322
+799,Liftbestuurder,415,609,2322
+800,Liftrijder,415,609,2322
+801,Lijstenmaker,411,411,2212
+802,Linnen en pellenfabrikant,211,208,2211
+803,Linnenbleker,412,463,2322
+804,Linnenfabrikant,211,208,2211
+805,Linnenknecht,412,464,2322
+806,Linnennaaister,411,560,2322
+807,Linnenreder,412,464,2322
+808,Linnenschuurder,412,464,2322
+809,Linnenweefster,412,464,2322
+810,Linnenwever,412,464,2322
+811,Lintwerker,213,462,2322
+812,Lithograaf,414,460,2222
+813,Locaalschoonhouder spoorwegen,415,618,2322
+814,Logementhouder,211,432,2312
+815,Logementhoudster,211,432,2312
+816,Lompenhandelaar,500,630,2312
+817,Lompenkoopman,500,630,2312
+818,Lompenmaker,424,536,2322
+819,Lompensorteerster,424,536,2322
+820,Loodgieter,411,407,2212
+821,Looier,411,466,2312
+822,Looiersgast,411,466,2322
+823,Looiersknecht,411,573,2322
+824,Loonslachter,411,468,2322
+825,Loopjongen,415,601,2322
+826,Loopknecht,415,601,2322
+827,Loopmeisje,415,601,2322
+828,Los-arbeider,421,619,2322
+829,Los-arbeider spoorwegen,421,619,2322
+830,Los-arbeidster,421,619,2322
+831,Los-werkman,421,619,2322
+832,Luchtpompster,424,534,2322
+833,Luciferdoosjesmaakster,424,548,2322
+834,Luciferdoosjesvuller,424,534,2322
+835,Luciferdopper,424,534,2322
+836,Lucifersdoosjesmaakster,424,548,2322
+837,Lucifersdoosjesmaker,424,548,2322
+838,Lucifersfabrikant,211,208,2211
+839,Lucifersmaker,424,534,2322
+840,Lucifervulster,424,534,2322
+841,Luitenant,101,226,1121
+842,Lunchroomhouder,211,434,2312
+843,Machinaal bontwever,213,464,2322
+844,Machinaal wever,412,536,2322
+845,Machinebankwerker,412,404,2222
+846,Machineconstructeur,412,404,2222
+847,Machinedrijver,412,403,2222
+848,Machinereparateur,412,404,2222
+849,Machinestoker,422,538,2322
+850,Machinestoker ijzergieter,422,538,2322
+851,Machinetekenaar,223,304,2222
+852,Machinewerkster,412,403,2222
+853,Machinezetter,412,403,2222
+854,Machinist,412,403,2222
+855,Machinist lampenfabriek,412,403,2222
+856,Machinist spoorwegen,412,403,2222
+857,Machiniste,412,403,2222
+858,Magazijnbediende,415,604,2322
+859,Magazijnchef,223,331,1321
+860,Magazijnjuffrouw,414,604,2322
+861,Magazijnknecht,415,604,2322
+862,Magazijnmeester,223,331,1321
+863,Majoor,101,112,1121
+864,Makelaar,211,205,1212
+865,Mandenmaker,411,546,2312
+866,Mangelder,415,616,2322
+867,Manicure,411,527,1312
+868,Manufacturier,211,476,2312
+869,Manufacturier lompen enz,211,476,2312
+870,Marechaussee,425,613,1322
+871,Marktbode,221,445,1322
+872,Marktkoopman,211,486,2312
+873,Marskramer,500,633,2312
+874,Mastloper,422,500,2322
+875,Matrassenmaker,213,462,2312
+876,Matroos,422,500,2322
+877,Mecanicien,412,404,2222
+878,Mechanicus,412,404,2222
+879,Medicinae doctor,100,108,1112
+880,Meester in de rechten,100,101,1112
+881,Meester tingieter,400,407,2212
+882,Meesterbakker Volksbelang,211,400,2221
+883,Meesterknecht,414,441,2321
+884,Meesterknecht linnenfabriek,414,441,2321
+885,Meesterknecht sigarenfabriek,414,441,2321
+886,Meesterknecht sigarenwinkel,414,441,2321
+887,Meesterknecht trijpfabriek,414,441,2321
+888,Meesterrangeerder,422,441,2221
+889,Meetarbeider,414,460,2222
+890,Meid,415,618,1322
+891,Melkslijter,211,482,2322
+892,Melkventer,211,482,2322
+893,Melkverkoper,211,482,2322
+894,Messenmaker,412,537,2312
+895,Metaalarbeider,412,537,2322
+896,Metaalbewerker,412,537,2322
+897,Metaaldraaier,412,537,2322
+898,Metaaldraaier en winkelier,412,537,2322
+899,Metaalpoetser,424,537,2322
+900,Metaalslijper,411,537,2322
+901,Meterijker electriciteit,221,301,1222
+902,Meteropnemer,415,508,1322
+903,Metselaar,413,415,2322
+904,Metselaarsleerling,413,572,2322
+905,Meubelfabrikant,211,208,2211
+906,Meubelmaker,411,411,2212
+907,Meubelmakerbaas,411,411,2212
+908,Mijningenieur,100,124,1122
+909,Mijnwerker,424,554,2322
+910,Militair,425,613,1322
+911,Modelmaker,411,411,2212
+912,Modenaaister,213,461,2322
+913,Modist,213,461,2322
+914,Modiste,213,461,2322
+915,Modiste hoedenvak,213,461,2322
+916,Molenaar,212,336,2212
+917,Molenaar en fabrikant,212,336,2212
+918,Molenaar winkelier,212,336,2212
+919,Molenaarsknecht,411,552,2322
+920,Molenaarster,212,336,2212
+921,Monteur,412,404,2222
+922,Musicus,222,300,1212
+923,Mutsenmaakster,213,462,2312
+924,Mutsennaaister,213,462,2322
+925,Mutsenwaster,415,616,2322
+926,Muziekhandelaar musicus,211,352,1212
+927,Muziekleraar,222,215,1222
+928,Muziekmeester,222,215,1222
+929,Muziekonderwijzer,222,215,1222
+930,Muzikant,222,501,1222
+931,Naaister,411,560,2322
+932,Nachtstoker,422,538,2322
+933,Nachtwaker,223,611,1322
+934,Natuurkundige,100,124,1122
+935,Nettenmaker,411,466,2312
+936,Notaris,100,103,1112
+937,Notarisklerk,221,455,1322
+938,Officier van Justitie,100,105,1112
+939,Olieslager,212,336,2212
+940,Onbezoldigd veldwachter,223,438,1322
+941,Onderbaas,223,332,2321
+942,Onderbaas fabriek,223,332,2321
+943,Onderbaas gloeilampenfabriek,223,332,2321
+944,Onderbaas landbouwer,223,332,2321
+945,Onderbaas Philips,223,332,2321
+946,Onderbaas sigarenfabriek,223,332,2321
+947,Ondergoedfabrikant,211,208,2211
+948,Ondermachinist,412,403,2222
+949,Ondermeesterknecht,414,441,2322
+950,Onderwijzer,221,215,1222
+951,Onderwijzeres,221,215,1222
+952,Ontvanger,100,212,1222
+953,Ontvanger der registratie,100,212,1222
+954,Onzelfstandig draadtrekster,412,534,2322
+955,Onzelfstandig landbouwer,423,523,3322
+956,Onzelfstandig reiziger,411,445,2322
+957,Onzelfstandig sigarenmaker,411,543,2322
+958,Onzelfstandig timmerman,413,413,2222
+959,Openbaar notaris,100,103,1112
+960,Oplegster,411,542,2322
+961,Opperman,421,574,2321
+962,Opsteekster Philips,424,534,2322
+963,Opzichter,223,332,2221
+964,Opzichter Gem waterleiding,223,332,2221
+965,Opzichter glasfabriek,223,332,2221
+966,Opzichter jachtvisserij,223,332,3221
+967,Opzichter lampenfabriek,223,332,2221
+968,Opzichter lucifersfabriek,223,332,2221
+969,Opzichter machinist,223,332,2221
+970,Opzichter sigarenfabriek,223,332,2221
+971,Opzichter spoorwegen,223,332,2221
+972,Opzichter vervoer,223,332,2221
+973,Organist,222,300,1212
+974,Overschuifster,424,534,2322
+975,Oversteker,424,534,2322
+976,Paardenslachter,211,468,2312
+977,Pachter,300,450,3322
+978,Pakhuisknecht,415,604,2322
+979,Pakker,424,534,2322
+980,Pakker sigarenfabriek,424,542,2322
+981,Pakkersbaas,424,534,2322
+982,Pakmeester,424,534,2322
+983,Pakster,424,534,2322
+984,Pakster bakkerij,424,571,2322
+985,Pakster gloeilampenfabriek,424,534,2322
+986,Paraplukoopman,211,351,2212
+987,Paraplumaakster,213,462,2312
+988,Parapluventer,211,631,2312
+989,Parapluventster,211,631,2312
+990,Parkeerknecht,415,611,2322
+991,Particulier,901,901,1212
+992,Particulier verpleegster,221,527,1312
+993,Particuliere,901,901,1212
+994,Passementmaker,213,462,2322
+995,Pellenweefster,412,536,2322
+996,Pellenwever,412,536,2322
+997,Pensionhouder,211,432,2312
+998,Pensionhoudster,211,432,2312
+999,Petroleumventer,500,633,2312
+1000,Pettenmaakster,213,462,2312
+1001,Pettenmaker,213,462,2312
+1002,Pianohandelaar,211,352,1212
+1003,Plaatwerker,414,408,2222
+1004,Plafonneerder,413,416,2322
+1005,Plakster,424,548,2322
+1006,Plakster sigarenkistfabriek,424,548,2322
+1007,Planter,100,121,3211
+1008,Ploegbaas,223,441,2321
+1009,Ploegbaas spoorwegen,223,441,2321
+1010,Ploegwerker spoorwegen,422,513,2322
+1011,Poelier,211,468,2312
+1012,Poetser,424,534,2322
+1013,Poetster lampenfabriek,424,534,2322
+1014,Polderman,422,626,2322
+1015,Polderwerker,422,626,2322
+1016,Polijster,412,537,2322
+1017,Politie-agent,223,439,1222
+1018,Politie-inspecteur,223,225,1221
+1019,Politiedienaar,223,439,1321
+1020,Pompster,424,534,2322
+1021,Pompster gloeilampenfabriek,424,534,2322
+1022,Poppenmaakster,424,543,2322
+1023,Poppenmaker,424,543,2322
+1024,Porceleindrukster,411,419,2322
+1025,Portier,415,609,1322
+1026,Portier parkeerwacht,415,609,1322
+1027,Portier Philips,415,609,1322
+1028,Portier spoorwegen,415,609,1322
+1029,Postbeambte,221,453,1322
+1030,Postbesteller,415,515,1322
+1031,Postbode,415,515,1322
+1032,Postconducteur,223,332,1222
+1033,Postillon,415,515,1322
+1034,Pottenbakker,412,535,2312
+1035,Pottenmaker,412,535,2322
+1036,Predikant,100,120,1112
+1037,Procuratiehouder,221,301,1222
+1038,Procureur,100,105,1112
+1039,Provinciale opzichter,223,332,1221
+1040,Raadsheer,100,105,1112
+1041,Radiohandelaar,211,352,2212
+1042,Rangeerder,422,513,2322
+1043,Rangeerder spoorwegen,422,513,2322
+1044,Rangeermeester,422,441,2222
+1045,Rechercheur,223,439,1222
+1046,Rechercheur Philips,223,439,1222
+1047,Reclameschilder,222,300,1212
+1048,Reisbediende,415,524,2322
+1049,Reiziger,211,445,2322
+1050,Reiziger in manufacturen,211,445,2322
+1051,Remmer,422,606,2322
+1052,Remmer spoorwegen,422,606,2322
+1053,Rentenier,100,243,1212
+1054,Rentenierster,100,243,1212
+1055,Reparateur,411,405,2212
+1056,Reparateur horloge bankwerker,411,405,2212
+1057,Reparateur linnenfabriek,412,534,2322
+1058,Ressertdraaier,412,537,2322
+1059,Revolverdraaier,412,537,2322
+1060,Rietdekker,413,418,2312
+1061,Rijgster,411,536,2222
+1062,Rijksambtenaar,221,301,1222
+1063,Rijksboekhouder,221,301,1222
+1064,Rijkscommies,221,301,1222
+1065,Rijkscommies der belastingen,221,301,1222
+1066,Rijksklerk,221,455,1322
+1067,Rijksontvanger,100,212,1221
+1068,Rijksschutter,425,613,1322
+1069,Rijksveldwachter,223,438,1322
+1070,Rijkswachter,223,438,1322
+1071,Rijkswegwerker,422,626,2322
+1072,Rijtuigenverhuurder,211,430,2312
+1073,Rijwiel en motorcontroleur,223,441,1321
+1074,Rijwielbewaarder,415,611,1322
+1075,Rijwielhandelaar,211,352,2212
+1076,Rijwielhandelaar spoorwegen,211,352,2212
+1077,Ringovenwerker,422,538,2322
+1078,Ringster,424,543,2322
+1079,Rioolmaker,413,626,2322
+1080,Roodverfster luciferfabriek,424,534,2322
+1081,Schaalknecht portier spoorwege,415,508,2322
+1082,Schaalknecht spoorwegen,415,508,2322
+1083,Schaapsherder,423,523,3322
+1084,Schakelbordwachter,223,506,1222
+1085,Scharenslijper,500,632,2312
+1086,Schaver,413,413,2222
+1087,Schaver kistenfabriek,414,413,2222
+1088,Scheepstimmerman,411,413,2212
+1089,Scheerder,412,536,2322
+1090,Scheerder linnenfabriek,412,536,2322
+1091,Scheerster,412,536,2322
+1092,Scheerster lampenfabriek,412,534,2322
+1093,Scheikundig analyste,221,452,1222
+1094,Scheikundig ingenieur,100,124,1122
+1095,Scheikundige,100,124,1122
+1096,Schilder,413,414,2212
+1097,Schildersknecht,413,572,2322
+1098,Schipper,211,446,2212
+1099,Schippersknecht,422,500,2322
+1100,Schoenenfabrikant,211,208,2211
+1101,Schoenmaakster,411,467,2212
+1102,Schoenmaker,411,467,2312
+1103,Schoenmaker winkelier,211,487,2312
+1104,Schoenmakersleerling,411,467,2322
+1105,Schoenstikster,411,558,2322
+1106,Schoenwinkelier,211,349,2212
+1107,Schoolhoofd,221,214,1121
+1108,Schoolhouder,221,215,1212
+1109,Schoolhoudster,221,215,1212
+1110,Schoolleerling,221,215,1222
+1111,Schoolonderwijzer,221,215,1222
+1112,Schoonhouder spoorwegen,415,618,2322
+1113,Schoonmaker,415,618,2322
+1114,Schout notaris,100,103,1111
+1115,Schrijfster,221,456,1222
+1116,Schrijfster lampenfabriek,221,456,1222
+1117,Schrijnersleerling,411,572,2222
+1118,Schrijnwerker,411,411,2212
+1119,Schrijnwerker timmerman,411,411,2212
+1120,Schrijver,221,456,1222
+1121,Schrijver gasfabriek,221,456,1222
+1122,Schutterser,425,613,2322
+1123,Secretaris,221,301,1222
+1124,Seinhuiswachter,223,506,1222
+1125,Seinwachter,223,506,1222
+1126,Seinwachter spoorwegen,223,506,1222
+1127,Sekretaris,221,301,1222
+1128,Sergeant,223,437,1321
+1129,Sergeant bij de genietroepen,223,437,1321
+1130,Sergeant majoor,223,437,1321
+1131,Sigarenfabrikant,211,208,2211
+1132,Sigarenkistenmaker,424,548,2322
+1133,Sigarenkistjespakster,424,548,2322
+1134,Sigarenkistjesplakster,424,548,2322
+1135,Sigarenmaakster,411,543,2312
+1136,Sigarenmaker,411,543,2312
+1137,Sigarenmaker arbeider spoorw,411,543,2312
+1138,Sigarenmaker barbier,411,543,2312
+1139,Sigarenmaker herbergier,411,543,2312
+1140,Sigarenmaker tapper,411,543,2312
+1141,Sigarenmaker winkelier,411,543,2312
+1142,Sigarenmakersknecht,424,572,2322
+1143,Sigarenmakersleerling,424,572,2322
+1144,Sigarenmeester,411,543,2321
+1145,Sigarenpakker,424,543,2322
+1146,Sigarenpakker winkelier,424,543,2322
+1147,Sigarenpakkersbaas,411,441,2321
+1148,Sigarenpakster,424,543,2322
+1149,Sigarenplakster,424,543,2322
+1150,Sigarenpoppenmaakster,424,543,2322
+1151,Sigarenpoppenmaker,424,543,2322
+1152,Sigarenpopper,424,543,2322
+1153,Sigarenpopster,424,543,2322
+1154,Sigarenringmaker,424,543,2322
+1155,Sigarenringster,424,543,2322
+1156,Sigarensorteerder,424,543,2322
+1157,Sigarensorteerster,424,543,2322
+1158,Sigarenstripper,424,543,2322
+1159,Sigaretteninlegster,424,543,2322
+1160,Sigarettenpakker,424,543,2322
+1161,Sigarettenpakster,424,543,2322
+1162,Sjouwer,422,605,2322
+1163,Sjouwer gloeilampenfabriek,422,605,2322
+1164,Sjouwerman,422,605,2322
+1165,Slachter,211,468,2312
+1166,Slachter kruidenier,211,468,2312
+1167,Slager,211,468,2312
+1168,Slagerijhoudster,211,468,2312
+1169,Slagersbediende,415,571,2322
+1170,Slagersknecht,415,571,2322
+1171,Slagerswinkelier,211,468,2312
+1172,Sleper,422,606,2322
+1173,Slijter,211,474,2312
+1174,Smelter,412,537,2322
+1175,Smid,411,408,2212
+1176,Smid bankwerker,412,408,2212
+1177,Smid fabriek,412,408,2222
+1178,Smid lucifersfabriek,412,408,2222
+1179,Smidsknecht,411,572,2322
+1180,Societeithouder,211,433,2212
+1181,Soldaat,425,613,1322
+1182,Soldeerder,424,534,2322
+1183,Soldeerster,424,534,2322
+1184,Sorteerder,424,534,2322
+1185,Sorteerder lampenfabriek,424,534,2322
+1186,Sorteerster,424,534,2322
+1187,Spiegelfabrikant,211,208,2211
+1188,Spinmeester,412,400,2221
+1189,Spinner,412,536,2322
+1190,Spinster,412,536,2322
+1191,Spiraalmaker,424,534,2322
+1192,Spiraalopzetster,424,534,2322
+1193,Spoelder,424,536,2322
+1194,Spoelenbaas,412,536,2321
+1195,Spoeler,424,536,2322
+1196,Spoelster,424,536,2322
+1197,Spoorwachter,223,506,1322
+1198,Spoorwegarbeider,422,513,2322
+1199,Spoorwegbediende,415,453,2322
+1200,Spoorwegconducteur,415,512,1222
+1201,Spoorwegmaker,422,513,2322
+1202,Spoorwegmeester,221,301,2222
+1203,Spoorwegopzichter,221,301,1222
+1204,Spoorwegwachter,223,506,1322
+1205,Spoorwegwachteres,223,506,1322
+1206,Spoorwegwachtster,223,506,1322
+1207,Spoorwegwerker,422,513,2322
+1208,Spoorwerker,422,513,2322
+1209,Spuitster,424,534,2322
+1210,Spuitster lampenfabriek,424,534,2322
+1211,Stadsarbeider,421,539,1322
+1212,Stadsontvanger,100,212,1221
+1213,Stadswerkman,422,626,2322
+1214,Stalhouder,211,430,2312
+1215,Stalknecht,422,526,1322
+1216,Stationsarbeider,422,513,1322
+1217,Stationsassistent,415,453,1322
+1218,Stationschef,223,234,1221
+1219,Stationschef tramwegmaatsch,223,234,1221
+1220,Stationskruier,422,605,1322
+1221,Steenarbeider,413,557,2322
+1222,Steenbakker,412,535,2312
+1223,Steenbewerker,413,557,2322
+1224,Steendrukker,411,458,2212
+1225,Steendrukkersgezel,411,458,2322
+1226,Steenfabrikant,211,208,2211
+1227,Steenhouwer,413,557,2312
+1228,Steenhouwer winkelier,211,557,2312
+1229,Steenkolendrager,422,605,2322
+1230,Steenkoolhandelaar,211,352,2212
+1231,Steenovengezel,422,538,2322
+1232,Steenslijper,413,557,2322
+1233,Steensorteerder,413,557,2322
+1234,Steenvoeger,413,415,2322
+1235,Stelster schoenmaakster,411,467,2312
+1236,Stengelaanzetster,424,534,2322
+1237,Stengelinzetster,424,534,2322
+1238,Stengelzetster,424,534,2322
+1239,Stenotypist,221,456,2222
+1240,Stenotypiste,221,456,2222
+1241,Sterker textielindustrie,424,536,2322
+1242,Sterrenmaakster,412,462,2322
+1243,Sterrenmaker,412,462,2322
+1244,Stikbewerker,411,560,2322
+1245,Stikster,411,558,2322
+1246,Stikster schoenmakerij,411,558,2322
+1247,Stoelenfabrikant,211,208,2211
+1248,Stoelenmaker,411,411,2212
+1249,Stoelenmatter,411,550,2312
+1250,Stoffeerder,411,417,2212
+1251,Stoffenbereider,412,536,2322
+1252,Stoffenfabrikant,211,208,2211
+1253,Stoffenperser,412,463,2322
+1254,Stoffenverver,412,463,2322
+1255,Stoker,422,538,2322
+1256,Stoker gasfabriek,422,538,2322
+1257,Stoker gemeente,422,538,2322
+1258,Stoker gloeilampenfabriek,422,538,2322
+1259,Stoker machinist,422,538,2322
+1260,Stoker spoorwegen,422,538,2322
+1261,Stoker waterleiding,422,538,2322
+1262,Stoombootcommissaris,223,321,2212
+1263,Stopster,412,561,2322
+1264,Straatdekker,422,626,2322
+1265,Straatmaker,422,626,2322
+1266,Straatmuzikant,222,501,1322
+1267,Straatwerker,422,626,2322
+1268,Stratenmaker,422,626,2322
+1269,Strijkster,415,616,2322
+1270,Stripper,424,542,2322
+1271,Stripster,424,542,2322
+1272,Stripster sigarenfabriek,424,543,2322
+1273,Strodekker,413,418,2312
+1274,Strohulzenmaakster,424,548,2322
+1275,Student,100,115,1122
+1276,Stukadoor,413,416,2322
+1277,Stukkendrager,422,605,2322
+1278,Stukkenpoetster linnenfabriek,422,618,2322
+1279,Stuurman,223,315,2222
+1280,Subsidiair ontvanger,100,212,1222
+1281,Suikerbakker,411,540,2212
+1282,Tabaksaanvochter,424,542,2322
+1283,Tabaksaftrekster,424,542,2322
+1284,Tabaksbewerker,424,542,2322
+1285,Tabaksbewerkster,424,542,2322
+1286,Tabaksdrager,424,542,2322
+1287,Tabaksfabrikant,211,208,2211
+1288,Tabakshandelaar,211,352,2212
+1289,Tabakskerver,424,542,2322
+1290,Tabaksplanter,100,121,3312
+1291,Tabakssorteerder,424,542,2322
+1292,Tabaksstrekster,424,542,2322
+1293,Tabaksstripper,424,542,2322
+1294,Tabaksstripster,424,542,2322
+1295,Tabakswerker,424,542,2322
+1296,Tandarts,100,108,1112
+1297,Tandtechniker,213,405,2212
+1298,Tapper,211,434,2312
+1299,Tapper en slijter,211,434,2312
+1300,Tapster,211,434,2312
+1301,Technicus,100,230,1122
+1302,Technisch ambtenaar,223,332,1222
+1303,Technisch opzichter,223,332,1221
+1304,Tekenaar,222,300,1212
+1305,Telefoniste,221,453,1322
+1306,Telegraafwachter,415,453,1322
+1307,Telegraafwachter spoorwegen,415,453,1322
+1308,Telegraafwerker spoorwegen,415,453,1322
+1309,Telegrafist,221,338,1222
+1310,Telegrafist spoorwegen,221,338,1222
+1311,Telegrafiste,221,338,1222
+1312,Telegrambesteller,415,515,1322
+1313,Textielarbeider,424,536,2322
+1314,Textielarbeidster,424,536,2322
+1315,Tijkenwever,412,536,2322
+1316,Timmerman,413,413,2212
+1317,Timmerman aannemer,211,207,2311
+1318,Timmerman bouwvakarbeider,413,413,2212
+1319,Timmerman cafehouder,413,413,2212
+1320,Timmerman chauffeur,413,413,2212
+1321,Timmerman meesterknecht,414,413,2212
+1322,Timmerman uitvoerder,211,207,2311
+1323,Timmermansbaas,411,413,2212
+1324,Timmermansknecht,413,572,2322
+1325,Timmermansleerling,413,572,2222
+1326,Tingieter,411,407,2312
+1327,Tolgaarder,223,442,1322
+1328,Tolgaardster,223,442,1322
+1329,Tolpaalster,223,442,1322
+1330,Tolpachter,223,442,1322
+1331,Touwslager,412,536,2312
+1332,Tramconducteur,415,512,1222
+1333,Tramwerker,422,513,2322
+1334,Transportarbeider,422,606,2322
+1335,Treinpoetser,422,513,2322
+1336,Trijpdrukker,412,536,2322
+1337,Trijpfabrikant,211,208,2211
+1338,Trijpscheerder,412,536,2322
+1339,Trijpwever,412,536,2322
+1340,Tuinbaas,300,522,3321
+1341,Tuinier,300,522,3312
+1342,Tuinierster,300,522,3312
+1343,Tuinknecht,423,522,3322
+1344,Tuinman,300,522,3312
+1345,Tuinman chauffeur,300,522,3312
+1346,Tuinman landbouwer,300,522,3312
+1347,Turfhandelaar,211,351,3212
+1348,Turfmaker,422,625,2322
+1349,Turfschipper,211,446,2212
+1350,Turfventer,500,633,2312
+1351,Twijner,424,536,2322
+1352,Twijnster,424,536,2322
+1353,Typiste,221,456,1222
+1354,Typiste secretarie,221,456,1222
+1355,Typograaf,414,460,1222
+1356,Uitgever,100,207,1211
+1357,Uitgever Philips,424,534,1322
+1358,Uitvoerder,211,207,2311
+1359,Vader van het Armhuis,223,302,1212
+1360,Varensgezel,422,500,2322
+1361,Varkensslachter,211,468,2312
+1362,Varkensslager,211,468,2312
+1363,Veearts,100,108,1112
+1364,Veehandelaar,211,351,3212
+1365,Veehouder,300,450,3312
+1366,Veehouder landbouwer,300,450,3312
+1367,Veekoopman,211,352,3212
+1368,Veenarbeider,422,625,2322
+1369,Veenarbeidster,422,625,2322
+1370,Veenbaas,422,625,2321
+1371,Veenwerker,422,625,2322
+1372,Velbereider,411,466,2322
+1373,Veldarbeider,423,523,3322
+1374,Veldwachter,223,438,1322
+1375,Venter,500,633,2312
+1376,Ventersknecht,500,633,2312
+1377,Ventster,500,633,2312
+1378,Ventster in garenband,500,633,2312
+1379,Verenigingsambtenaar,221,301,1222
+1380,Vergunninghouder,211,434,2312
+1381,Verificateur,100,212,1122
+1382,Verkoopster,415,564,2322
+1383,Verloskundige,100,108,1112
+1384,Verpleegster,415,527,1322
+1385,Verpleger,415,527,1322
+1386,Vertegenwoordiger,211,445,1322
+1387,Verver,412,463,2322
+1388,Verversknecht,412,572,2322
+1389,Verzekeringsagent,221,445,1222
+1390,Vetweider,300,450,3312
+1391,Vezelfabrikant appreteerder,211,208,2211
+1392,Viskoopman,211,487,2312
+1393,Visser,302,521,3312
+1394,Vleeshouwer,211,468,2312
+1395,Voeger,413,415,2322
+1396,Voerman,422,606,2312
+1397,Voerman Philips,422,606,2322
+1398,Voerman steenfabriek,422,606,2322
+1399,Volder,424,536,2322
+1400,Volontair,221,453,1322
+1401,Volontair garage,221,456,1322
+1402,Volontair secretaris,221,301,1222
+1403,Voorman,223,441,2321
+1404,Voorman rangeerder,223,441,2321
+1405,Voorman spoorwegarbeider,223,441,2321
+1406,Voorman spoorwegen,223,441,2321
+1407,Vormwerker,412,537,2322
+1408,Vouwster,424,536,2322
+1409,Vrachtondernemer,211,314,2211
+1410,Vrachtrijder,422,606,2312
+1411,Vroedmeester,221,303,1212
+1412,Vroedvrouw,221,303,1212
+1413,Vuller lucifersdoosjes,424,534,2322
+1414,Vulster lucifersdoosjes,424,534,2322
+1415,Vuurwerker,422,538,2322
+1416,Waagmeester,223,319,2321
+1417,Waarnemend 1e verpleger,415,527,1322
+1418,Wachter,223,506,1322
+1419,Wachtmeester,223,437,1321
+1420,Wagenmaker,411,412,2212
+1421,Wagenmeester,415,441,2321
+1422,Wagensorteerder,415,513,2322
+1423,Wasbaas,412,463,2322
+1424,Wasbleker,412,463,2322
+1425,Wasblekersknecht,412,578,2322
+1426,Wasser,415,616,2322
+1427,Wasvrouw,415,616,2322
+1428,Weefmeester,213,400,2221
+1429,Weefmeester linnenknecht,213,400,2221
+1430,Weefster,412,536,2312
+1431,Weefster landbouwerster,412,536,2312
+1432,Wegarbeider,422,626,2322
+1433,Weger spoorwegen,415,508,2322
+1434,Wegwerker,422,626,2322
+1435,Wegwerker spoorwegen,422,626,2322
+1436,Werkbode,415,618,1322
+1437,Werker,422,626,2322
+1438,Werkman,422,539,3322
+1439,Werkmeester,411,400,2221
+1440,Werkmeid,415,618,2322
+1441,Werknemer,422,539,2322
+1442,Werkster,415,618,2322
+1443,Werktuigbouwkundige,100,230,1122
+1444,Werktuigmaker,411,405,2212
+1445,Werkvrouw,415,618,2322
+1446,Werkvrouw Philips,415,618,2322
+1447,Wethouder,100,114,1212
+1448,Wever,412,536,2312
+1449,Wever landbouwer,412,536,2312
+1450,Weversbaas,412,536,2321
+1451,Weversleerling,424,573,2322
+1452,Wieldraaier,412,536,2322
+1453,Wijnhandelaar,211,352,2212
+1454,Wijnkoper,211,351,2212
+1455,Wijnpakker,415,604,2322
+1456,Wikkelaar,424,534,2322
+1457,Winkelbaas,223,477,2321
+1458,Winkelbediende,415,564,2322
+1459,Winkelchef,223,477,2321
+1460,Winkelhoudster,211,477,2312
+1461,Winkelier,211,477,2312
+1462,Winkelier houtbewerker,211,477,2312
+1463,Winkelier postagent,211,477,2312
+1464,Winkelier schoenmaker,211,477,2312
+1465,Winkelier sigarenmaker,211,477,2312
+1466,Winkelier vleeswaren,211,477,2312
+1467,Winkelierster,211,477,2312
+1468,Winkelierster petten,211,349,2212
+1469,Winkeljuffrouw,415,564,2322
+1470,Winkelknecht,415,564,2322
+1471,Wisselaar,211,305,1222
+1472,Wisselloper,415,601,1322
+1473,Wisselwachter,223,506,1322
+1474,Wolfabrikant,211,208,2211
+1475,Wollenstoffenbereider,412,536,2322
+1476,Wollenstoffenfabrikant,211,208,2211
+1477,Wollenwever,412,536,2322
+1478,Wolspinster,412,536,2322
+1479,Wolspoelster,424,536,2322
+1480,Zaadhandelaar,211,352,3212
+1481,Zaakwaarnemer,100,205,1222
+1482,Zadelmaker,213,465,2312
+1483,Zager,411,572,2322
+1484,Zeeldraaier,412,536,2322
+1485,Zeepfabrikant,211,208,2211
+1486,Zeepzieder,411,540,2212
+1487,Zeepziedersknecht,424,572,2322
+1488,Zeilmaker,411,466,2312
+1489,Zelfstandig aannemer,211,207,2311
+1490,Zelfstandig kistenmaker,211,411,2212
+1491,Zelfstandig landbouwer,300,450,3312
+1492,Zelfstandig metselaar,211,415,2312
+1493,Zelfstandig smid,211,408,2212
+1494,Zijdefabrikant,211,208,2211
+1495,Zonder,900,900,0
+1496,Zonder beroep,900,900,0
+1497,Zoutzieder,424,554,2312
+1498,1e klerk Krankzinnigengesticht,221,455,1322
+1499,1e luitenant,101,226,1121
+1500,1e seinwachter,223,506,2221
+1501,Bestuurslid Ned RK Fab Bond,100,109,1221
+1502,Secr penningmeester NRKFB,221,301,1222
+1503,Secr penningmeester Waterschap,221,301,1222
+1504,Winkelierster expeditieondern,211,477,2312
+1505,Rechter arrondissementsrechtb,100,105,1111
+1506,Magazijnemploye,415,604,2322
+1507,Spoorwegarbeider wisselwachter,422,513,1322
+1508,Chef Philips,223,332,2221

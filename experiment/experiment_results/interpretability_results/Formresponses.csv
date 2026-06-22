@@ -1,0 +1,838 @@
+Timestamp,How would you rate your SQL experience? ,Have you worked with relational database schemas before?,"Q1: Count individuals with no occupation.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q1 using Schema A?,"Q2: Count individuals with no death date.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q2 using Schema A?,"Q3: Average age at marriage per gender.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q3 using Schema A?,"Q4: Average age at death for individuals without parental information.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q4 using Schema A?,"Q5: Percentage of children having the same standardised occupation as either of their parents.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q5 using Schema A?,"Q1: Count individuals with no occupation.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q1 using Schema B?,"Q2: Count individuals with no death date.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q2 using Schema B?,"Q3: Average age at marriage per gender.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q3 using Schema B?,"Q4: Average age at death for individuals without parental information.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q4 using Schema B?,"Q5: Percentage of children having the same standardised occupation as either of their parents.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q5 using Schema B?,"Q1: Count individuals with no occupation.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q1 using Schema C?,"Q2: Count individuals with no death date.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q2 using Schema C?,"Q3: Average age at marriage per gender.  
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q3 using Schema C?,"Q4: Average age at death for individuals without parental information.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q4 using Schema C?,"Q5: Percentage of children having the same standardised occupation as either of their parents.
+Write the SQL or SQL-like query you would use for this task.",How easy was it to determine Q5 using Schema C?,"Overall, which schema did you find easiest to use for setting up the queries?",Why did you choose this schema?,Which schema did you find most difficult to use?,Why did you choose this schema?,Any comments?
+13/06/2026 12:54:38,3,Yes,"Select COUNT(*) 
+From id_person as a
+Left join id_bereop as b  on a.id = b.id
+Where b.id is NULL or b.bereop is NULL or b.bereop in (""Geen"", ""Zonder"");",6,"Select COUNT(*)
+From id_person as p
+Where p.odatum is NULL or p.odatum = ' ' or p.odatum is '00-00-0000'",7,"Select p.sexe, AVG(marriage_age)
+From id_person as p
+Join idhuw as m on p.id = m.id_man or p.id = m.id_vrouw
+Where p.gdatum is NOT NULL and p.gdatum != '00-00-0000'
+           and m.hdatum is NOT NULL and m.hdatum != '00-00-0000'
+Group by p.sexe
+",6,"Select AVG(p.odatum-p.gdatum) 
+From id_person as p
+Where p.id_vater = 0
+           and p.id_moeder =0
+           and p.gdatum is NOT NULL and p.gdatum != '00-00-0000'
+          and p.odatum is NOT NULL AND p.odatum != '00-00-0000';",7,"with father_matches as (
+    take persons as child
+    join to father (where father_id is not 0)
+    join child and father to their standardized occupations
+    keep if child_job matches father_job
+)
+
+do the same for the mother and store as mother_matches
+
+all_matches as (
+    select child_id from father_matches
+    union
+    select child_id from mother_matches
+),
+
+with denominator as (
+    take persons as child
+    join to their standardized occupation
+    try to join father and mother standardized occupations
+    keep only if:
+      - child has a known job
+      - and at least one parent (father or mother) has a known job
+)
+
+Select (
+   (Select COUNT(*) from all_matches) *100 / COUNT(*)  as percent)
+From denominator
+)
+
+",2,"Select COUNT(*)
+From person as p
+Left join occupation as o on p.person_id = o.person_id
+Where o.person_id is NULL or o.occupation_status != ""known"";
+",7,"Select COUNT(*)
+From person p
+Left join person_death as pd on p.person_id = pd.person_id
+Where pd.person_id is NULL or pd.death_date_status != 'known' ;",6,"Select p.sexe as gender,  AVG(m.marriage_date_parsed - pb.birth_date_parsed)
+From person as p
+Join person_birth as pb on p.person_id = pb.person_id
+Join marriage as m on (p.person_id = m.husband_id or p.person_id = m.wife_id)
+Where pb.birth_date_status = 'known'
+  and m.marriage_date_status = 'known'
+Group by p.sexe",5,"Select AVG(pd.death_date_parsed - pb.birth_date_parsed)
+From person as p
+Join parental_status as ps on p.person_id = ps.person_id
+Join person_birth as pb on p.person_id = pb.person_id
+Join person_death as pd on p.person_id = pd.person_id
+Where ps.father_status != 'known' 
+    and ps.mother_status != 'known'
+   and pb.birth_date_status = 'known'
+  and pd.death_date_status = 'known'",6,"With father_matches as (
+    take person as child
+    join parental_status to find father_id
+    join child and father to occupation
+    keep if child job_status and father job_status are 'known'
+    keep if child job equals father job
+)
+
+Same for mother_matches
+
+all_matches as (
+    select child_id from father_matches
+    union
+    select child_id from mother_matches
+),
+
+with denominator as (
+    take persons as child
+    join child to occupation
+    join parental_status to find parents
+    join parents to their occupations
+    keep only if:
+      - child job_status is 'known'
+      - and at least one parent job_status is 'known'
+)
+
+Select (
+   (Select COUNT(*) from all_matches) *100 / COUNT(*)  as percent)
+From denominator
+)
+
+",2,"Select COUNT(*)
+From person as p
+Left join occupation_event as oe on p.person_id = oe.person_id
+Where oe.occupation_event_id is NULL;",7,"Select COUNT(*)
+From person as p
+Where not exists (
+     Select 1
+     From person_death_date as pdd
+     Where pdd.person_id = p.person_id
+)",6,"Select p.sexe,  AVG(md.marriage_date_parsed - pbd.birth_date_parsed)
+from person as p
+join person_birth_date as pbd on p.person_id = pbd.person_id
+join marriage_partner as mp on p.person_id = mp.partner_id
+join marriage_date as md on mp.marriage_id = md.marriage_id
+group by p.sexe",6,"Select AVG(pdd.death_date_parsed - pbd.birth_date_parsed)
+From person as p
+Join person_birth_date as pbd on p.person_id = pbd.person_id
+Join person_death_date as pdd on p.person_id = pdd.person_id
+Where not exists (
+    Select 1 
+    From parent_link as pl
+    Where pl.child_id = p.person_id
+      and pl.parent_role in ('father', 'mother')
+)",5,"with father_matches as (
+    take person as child
+    join parent_link to find parent_id (where parent_role is 'father')
+    join child and father to occupation_event
+    join both occupation_events to occupation_value
+    keep if child standardized_occupation equals father standardized_occupation
+)
+
+Same with mother_matches
+
+all_matches as (
+    select child_id from father_matches
+    union
+    select child_id from mother_matches
+),
+
+With denominator as (
+    take person as child
+    join child to occupation_event and occupation_value
+    join parent_link to find parents
+    join parents to their occupation_event and occupation_value
+    keep only if:
+      - child has a valid record in occupation_value
+      - and at least one connected parent has a valid record in occupation_value
+)
+
+Select (
+   (Select COUNT(*) from all_matches) *100 / COUNT(*)  as percent)
+From denominator
+)
+",2,Schema B,The status helps with knowing missing values or not. It feels more organized than A but not too overly organized like C where I have to do many many joins.,Schema C,Too organized and too many joins. Its too fragmented. While A was frustrating to deal with when there is missing data but scheme C made my head spin,
+15/06/2026 02:07:34,2,A little,"SELECT COUNT(DISTINCT id_person.id)
+FROM id_person AS p, idberoep AS b
+JOIN p, b
+ON p.id = b.id
+WHERE NOT EXISTS (SELECT id_person.id 
+                                      FROM id_person AS p, idberoep AS b
+                                      WHERE p.id = b.id)
+OR b.beroep = ""Geen"" OR b.beroep = ""Zonder"" ",5,"SELECT COUNT(DISTINCT id_person.id)
+FROM id_person AS p
+WHERE p.gdatum = 0",7,"SELECT AVG(idhuw.hdatum - id_person.gdatum)
+FROM idhuw AS i, id_person AS p
+JOIN i, p
+ON i.id_man = p.id AND i.id_vrouw = p.id
+GROUP BY p.sexe",5,"SELECT (id_person.id) AS people_without_parents
+FROM id_person AS p
+WHERE p.id_moeder = 0 OR p.id_vader = 0
+
+SELECT AVG(people_without_parents.odatum - people_without_parents.gdatum)
+FROM people_without_parents AS pwp",5,"SELECT (COUNT(DISTINCT p1.id) / (SELECT COUNT(DISTINCT b.id)
+                                                           FROM idberoep AS b)) * 100
+FROM id_person AS p1, id_person AS p2
+JOIN idberoep AS b1 ON b1.id = p1.id
+JOIN idberoep AS b2 ON b2.id = p2.id
+JOIN stberoep AS stb1 ON stb1.beroep = b1.beroep
+JOIN stberoep AS stb2 ON stb2.beroep = b2.beroep
+WHERE (p1.id_vader = p2.id OR p1.id_moeder = p2.id) 
+AND stb1.st_beroep = stb2.st_beroep
+",2,"SELECT COUNT(DISTINCT p.person_id)
+FROM person AS p
+JOIN occupation AS o
+ON o.person_id = p.person_id
+WHERE o.occupation_status = ""not_recorded""
+",6,"SELECT COUNT(DISTINCT p.person_id)
+FROM person AS p
+JOIN person_death AS pd
+ON pd.person_id = p.person_id
+WHERE pd.death_date_status = ""not_recorded""",6,"SELECT AVG(m.marriage_date_raw - pb.birth_date_raw)
+FROM marriage AS m, person_birth AS pb
+JOIN person AS p
+ON p.person_id = m.husband_id
+JOIN pb 
+ON pb.person_id = m.husband_id
+JOIN person AS p
+ON p.person_id = m.wife_id
+JOIN pb 
+ON pb.person_id = m.wife_id
+GROUP BY p.sexe",4,"SELECT AVG(pd.death_date_raw - pb.birth_date_raw)
+FROM person_death AS pd, person_birth AS pb
+JOIN person_death 
+ON pb.person_id = p.person_id
+JOIN parental_status AS ps
+ON pb.person_id = ps.person_id
+WHERE ps.father_status = ""not_recorded"" AND ps.mother_status = ""not recorded""",3,"SELECT (COUNT(DISTINCT ps.person_id) / (SELECT COUNT(DISTINCT o.person_id)
+                                                           FROM occupation AS o)) * 100
+FROM parental_status AS ps
+
+JOIN occupation AS o
+ON o.person_id = ps.person_id
+JOIN standard_occupation AS so
+ON so.standard_occupation_id = o.standard_occupation_id
+
+JOIN occupation AS of
+ON of.person_id = ps.father_id
+JOIN standard_occupation AS sof
+ON sof.standard_occupation_id = of.standard_occupation_id
+
+JOIN occupation AS om
+ON om.person_id = ps.mother_id
+JOIN standard_occupation AS som
+ON som.standard_occupation_id = om.standard_occupation_id
+
+WHERE so.st_occupation = sof.st_occupation
+   OR so.st_occupation = som.st_occupation",2,"SELECT COUNT(DISTINCT p.person_id)
+FROM person AS p
+JOIN occupation_event oe
+ON oe.person_id = p.person_id
+JOIN occupation_value_status ovs
+ON ovs.occupation_event_id = oe.occupation_event_id
+WHERE NOT EXISTS (SELECT oe.person_id
+                                      FROM occupation_event AS oe)
+OR ovs.occupation_status = ""None""",4,"SELECT COUNT(DISTINCT person_id)
+FROM person_death_date_status",7,"SELECT AVG(md.marriage_date_parsed - pbd.birth_date_parsed)
+FROM marriage_date AS md
+
+JOIN marriage_partner mp
+ON md.marriage_id = mp.marriage_id
+
+JOIN person p
+ON p.person_id = mp.person_id
+
+JOIN person_birth_date pbd
+ON p.person_id = pbd.person_id
+
+GROUP BY p.sexe",4,"SELECT AVG(pdd.death_date_parsed - pbd.birth_date_parsed)
+FROM person AS p
+
+JOIN person_birth_date pbd
+ON pbd.person_id = p.person_id
+
+JOIN person_death_date pdd
+ON pdd.person_id = p.person_id
+
+JOIN parent_link_status pls
+ON pls.child_id = p.person_id
+",4,"SELECT (COUNT(DISTINCT pl.child_id) / (SELECT COUNT(DISTINCT child_id)
+                                                                       FROM parent_link)) * 100
+FROM parent_link AS pl
+
+JOIN occupation_event oe
+ON oe.person_id = pl.child_id
+
+JOIN occupation_standardisation os
+ON os.occupation_event_id = oe.occupation_event_id
+
+JOIN occupation_event oep
+ON oep.person_id = pl.parent_id
+
+JOIN occupation_standardisation osp
+ON osp.occupation_event_id = oep.occupation_event_id
+
+WHERE os.standard_occupation_id = osp.standard_occupation_id",3,Schema C,In schema C the information was easier to retrieve since there was a clear separation between the recorded and missing values.,Schema B,It felt like schema B required the most joins and therefore the queries became confusing very quickly. ,
+15/06/2026 10:33:53,2,A little,"SELECT COUNT(p.id) AS people_with_no_occupation
+FROM id_person p
+LEFT JOIN idberoep b
+  ON p.id = b.id
+ AND b.beroep NOT IN ('Geen', 'Zonder')
+WHERE b.id IS NULL;",4,"SELECT COUNT(p.id) AS people_with_no_deathdate
+FROM id_person p
+WHERE p.odatum  = 0;",7,"SELECT 
+    p.sexe AS gender,
+    AVG(DATEDIFF(h.hdatum, p.gdatum) / 365) AS avg_age_at_marriage
+FROM id_person p
+JOIN idhuw h
+  ON p.id = h.man OR p.id = h.vrouw
+WHERE p.gdatum <> 0
+  AND h.hdatum <> 0
+GROUP BY p.sexe",1,"SELECT 
+    AVG(DATEDIFF(p.odatum, p.gdatum) / 365) AS avg_age_at_death
+FROM id_person p
+WHERE p.vader = 0
+  AND p.moeder = 0
+  AND p.gdatum <> 0
+  AND p.odatum <> 0;",2,"SELECT 
+    100.0 * COUNT(DISTINCT CASE
+        WHEN child_st.stberoep = father_st.stberoep
+          OR child_st.stberoep = mother_st.stberoep) / COUNT(DISTINCT c.id) AS  pct_children_same_occupation_as_parent
+
+FROM id_person c
+JOIN idberoep child_occ
+  ON c.id = child_occ.id
+JOIN stberoep child_st
+  ON child_occ.beroep = child_st.beroep
+
+LEFT JOIN idberoep father_occ
+  ON c.vader = father_occ.id
+LEFT JOIN stberoep father_st
+  ON father_occ.beroep = father_st.beroep
+
+LEFT JOIN idberoep mother_occ
+  ON c.moeder = mother_occ.id
+LEFT JOIN stberoep mother_st
+  ON mother_occ.beroep = mother_st.beroep
+
+WHERE (c.vader <> 0 OR c.moeder <> 0)
+  AND child_st.stberoep NOT IN ('Geen', 'Zonder');",2,"SELECT COUNT(p.person_id) AS people_with_no_occupation
+FROM person p
+LEFT JOIN occupation o
+  ON p.person_id = o.person_id
+ AND o.standard_occupation_id IS NOT NULL
+WHERE o.person_id IS NULL;",7,"SELECT COUNT(p.person_id) AS people_with_no_deathdate
+FROM person p
+LEFT JOIN person_death d
+  ON p.person_id = d.person_id
+ AND d.death_date_status = 'known'
+WHERE d.person_id IS NULL;",3,"WITH married_people AS (
+    SELECT husband_id AS person_id, marriage_date_parsed
+    FROM marriage
+    WHERE husband_status = 'known'
+      AND marriage_date_status = 'known'
+
+    UNION ALL
+
+    SELECT wife_id AS person_id, marriage_date_parsed
+    FROM marriage
+    WHERE wife_status = 'known'
+      AND marriage_date_status = 'known'
+)
+
+SELECT 
+    p.sexe AS gender,
+    AVG(DATEDIFF(m.marriage_date_parsed, b.birth_date_parsed) / 365) 
+        AS avg_age_at_marriage
+FROM married_people m
+JOIN person p
+  ON p.person_id = m.person_id
+JOIN person_birth b
+  ON p.person_id = b.person_id
+WHERE b.birth_date_status = 'known'
+GROUP BY p.sexe;",1,"SELECT 
+    AVG(DATEDIFF(day, b.birth_date_parsed, d.death_date_parsed) / 365) 
+        AS avg_age_at_death
+FROM person p
+JOIN person_birth b
+  ON p.person_id = b.person_id
+JOIN person_death d
+  ON p.person_id = d.person_id
+LEFT JOIN parental_status ps
+  ON p.person_id = ps.person_id
+WHERE b.birth_date_status = 'known'
+  AND d.death_date_status = 'known'
+  AND (ps.father_status IS NULL OR ps.father_status <> 'known')
+  AND (ps.mother_status IS NULL OR ps.mother_status <> 'known');",1,"WITH known_occupations AS (
+    SELECT DISTINCT
+        person_id,
+        standard_occupation_id
+    FROM occupation
+    WHERE occupation_status = 'known'
+      AND standard_occupation_id IS NOT NULL
+)
+
+SELECT
+    100.0 * COUNT(DISTINCT CASE
+        WHEN child_occ.standard_occupation_id = father_occ.standard_occupation_id
+          OR child_occ.standard_occupation_id = mother_occ.standard_occupation_id
+        THEN p.person_id
+    END) / COUNT(DISTINCT p.person_id) 
+        AS pct_children_same_occupation_as_parent
+FROM person p
+JOIN parental_status ps
+  ON p.person_id = ps.person_id
+JOIN known_occupations child_occ
+  ON p.person_id = child_occ.person_id
+LEFT JOIN known_occupations father_occ
+  ON ps.father_id = father_occ.person_id
+ AND ps.father_status = 'known'
+LEFT JOIN known_occupations mother_occ
+  ON ps.mother_id = mother_occ.person_id
+ AND ps.mother_status = 'known'
+WHERE ps.father_status = 'known'
+   OR ps.mother_status = 'known';",1,"SELECT COUNT(p.person_id) AS people_with_no_occupation
+FROM person p
+LEFT JOIN (
+    SELECT DISTINCT oe.person_id
+    FROM occupation_event oe
+    JOIN occupation_value ov
+      ON oe.occupation_event_id = ov.occupation_event_id
+) occ
+  ON p.person_id = occ.person_id
+WHERE occ.person_id IS NULL;",2,"SELECT COUNT(p.person_id) AS people_with_no_deathdate
+FROM person p
+LEFT JOIN person_death_date d
+  ON p.person_id = d.person_id
+WHERE d.person_id IS NULL;",2,"SELECT
+    p.sexe AS gender,
+    AVG(DATEDIFF(day, bd.birth_date_parsed, md.marriage_date_parsed) / 365)
+        AS avg_age_at_marriage
+FROM person p
+JOIN person_birth_date bd
+  ON p.person_id = bd.person_id
+JOIN marriage_partner mp
+  ON p.person_id = mp.person_id
+JOIN marriage_date md
+  ON mp.marriage_id = md.marriage_id
+GROUP BY p.sexe;",1,"SELECT
+    AVG(DATEDIFF(day, bd.birth_date_parsed, dd.death_date_parsed) / 365)
+        AS avg_age_at_death
+FROM person p
+JOIN person_birth_date bd
+  ON p.person_id = bd.person_id
+JOIN person_death_date dd
+  ON p.person_id = dd.person_id
+LEFT JOIN parent_link pl
+  ON p.person_id = pl.child_id
+WHERE pl.child_id IS NULL;",1,"WITH known_occupations AS (
+    SELECT DISTINCT
+        oe.person_id,
+        os.standard_occupation_id
+    FROM occupation_event oe
+    JOIN occupation_standardisation os
+      ON oe.occupation_event_id = os.occupation_event_id
+),
+
+child_parent_occupations AS (
+    SELECT DISTINCT
+        pl.child_id,
+        child_occ.standard_occupation_id AS child_occupation,
+        parent_occ.standard_occupation_id AS parent_occupation
+    FROM parent_link pl
+    JOIN known_occupations child_occ
+      ON pl.child_id = child_occ.person_id
+    JOIN known_occupations parent_occ
+      ON pl.parent_id = parent_occ.person_id
+)
+
+SELECT
+    100.0 * COUNT(DISTINCT CASE
+        WHEN child_occupation = parent_occupation
+        THEN child_id
+    END) / COUNT(DISTINCT child_id)
+        AS pct_children_same_occupation_as_parent
+FROM child_parent_occupations;",1,Schema A,I is clear and readable.,Schema C,Finding required attributes was time consuming and annoying.,
+17/06/2026 12:20:13,3,A little,"select COUNT (*) 
+from id_person, idberoep, stberoep 
+where id_person.id=idberoep.id 
+and idberoep.beroep=stberoep.beroep
+and stberoep.st_beroep IN ('Geen' , 'Zonder'); 
+",5,"select COUNT(*) from id_person 
+where id <> 0 and odatum=0; ",4,"select AVG(Year(idhuw.hdatum) - Year(man.gdatum)) as avg_man, 
+            AVG(Year(idhuw.hdatum) - Year(woman.gdatum)) as avg_woman
+from id_person as man, id_person as woman, idhuw
+where idhuw.id_man=man.id and idhuw.id_vrouw=woman.id;
+",1,"select AVG(Year(odatum)-Year(gdatum))
+from id_person 
+where id <> 0 and odatum is not null and gdatum is not null and id_vader=0 and id_moeder=0;",4,"(not sure how to write this in sql)
+
+select 100.0 * sum( if {select * 
+                                         from beroep as bp, stberoep as stp
+                                         where bp.id=f.id and bp.beroep=stp.beroep and 
+                                          stp.st_beroep = stberoep.st_beroep}==true  OR
+                                      if {select * 
+                                         from beroep as bp2, stberoep as stp2
+                                         where bp2.id=m.id and bp2.beroep=stp2.beroep and 
+                                          stp2.st_beroep = stberoep.st_beroep}==true ) / count(*)
+from id_person as p, id_person as f, id_person as m, idberoep, stberoep
+where p.id_vader = f.id and p.id_moeder = m.id 
+and p.id = idberoep.id and idberoep.beroep = stberoep.beroep
+and stberoep.st_beroep in not null;",2,"select COUNT(*) 
+from person as p, occupation as o 
+where p. person_id = o.person_id and occupation_status<>'recorded';",6,"select COUNT(*)
+from person as p, person_death as pd
+where p.person_id=pd.person_id and death.date.status<>'recorded';",6,"select AVG(m1.marriage_year - pb1.birth_year) as avg_man, 
+            AVG(m2.marriage_year - pb2.birth_year) as avg_woman
+from person as p1, person_birth as pb1, marriage as m1,
+          person as p2, person_birth as pb2, marriage as m2
+where pb1.person_id = p1.person_id and p1.person_id = m1.husband_id 
+            and pb2.person_id = p2.person_id and p2.person_id = m2.wife_id
+            and m1.husband_status='recorded' and m2.wife_status='recorded';
+",3,"select AVG(pd.death_year - pb.person_id) 
+from person as p, person_death as pd, parental_status as ps, person_birth as pb
+where p.person_id = pb.person_id and p.person_id = ps.person_id
+            and p.person_id = pd.person_id
+            and ps.father_status <> 'recorded' and ps.mother_status <> 'recorded';",6,"(again not sure how the query should be written, also I found this question very difficult since I'm not sure how to execute the logic)
+
+select 100.0 * sum( if {select * 
+                                        from occupation as o1, standard_occupation as so1
+                                        where o1.person_id = f.person_id 
+                                                    and o1.standard_occupation_id = so1.standard_occupation_id
+                                                    and so1.st_occupation = so.st_occupation} == TRUE OR
+                                         {select * 
+                                        from occupation as o2, standard_occupation as so2
+                                        where o2.person_id = m.person_id 
+                                                    and o2.standard_occupation_id = so2.standard_occupation_id
+                                                    and so2.st_occupation = so.st_occupation} == TRUE) 
+                               / count(*)
+from person as p, parental_status as ps, 
+         person as f, person as m, occupation as o, standard_occupation as so
+where p.id = ps.person_id and p.id = o.occupation_id 
+            and o.standard_occupation_id = so.standard_occupation_id
+            and o.occupation_status='recorded';",1,"select COUNT(*) 
+from person as p, occupation_event as oe, occupation_value_status as ovs
+where p.person_id = oe.person_id and oe.occupation_event_id = ovs.occupation_event_id;
+   ",6,"select COUNT(*)
+from person as p, person_death_date_status as pds
+where p.person_id = pds.person_id;",7,"select AVG(YEAR(md1.marriage_date_parsed) - YEAR(pb1.birth_date_parsed)) as  
+            avg_age_man, 
+            AVG(YEAR(md2.marriage_date_parsed) - YEAR(pb2.birth_date_parsed)) as 
+            avg_age_woman
+from person as p1, person as p2, person_birth_date as pb1, person_birth_date as pb2,
+         marriage_partner as husband, marriage_partner as wife, 
+         marriage_event as m1, marriage_date as md1,
+         marriage_event as m2, marriage_date as md2
+where husband.partner_role = 'husband' and wife.partner_role='wife'
+            and p1.person_id = husband.person_id and p1.person_id = pb1.person_id 
+            and husband.marriage_id = m1.marriage_id and m1.marriage_id = md1.marriage_id
+            and p2.person_id = wife.person_id and p2.person_id = pb2.person_id;
+            and wife.marriage_id = m2.marriage_id and m2.marriage_id = md2.marriage_id;",2,"select AVG(YEAR(pd.death_date_parsed) - YEAR(pb.birth_date_parsed))
+from person as p, person_death_date as pd, person_birth_date as pb,
+         parent_link_status as ps
+where p.person_id = pd.person_id and p.person_id = pb.person_id 
+           and ps.parent_role in ('father','mother');",5,"(you've lost me)
+
+select 100.0 * sum( if{ select *
+                                        from occupation_event oe1, occupation_standardisation os1,
+                                                  standard_occupation as so1, 
+                                         where so1.st_occupation = so.st_occupation 
+                                                  and oe1.person_id = pf.person_id,
+                                                  and oe1.occupation_event_id = os1.occupation_event_id
+                                                  and os1.standard_occupation_id = so1.standard_occupation_id
+                                           } == TRUE or
+                                     if{ select *
+                                        from occupation_event oe2, occupation_standardisation os2,
+                                                  standard_occupation as so2, 
+                                         where so2.st_occupation = so.st_occupation 
+                                                  and oe2.person_id = pm.person_id,
+                                                  and oe2.occupation_event_id = os2.occupation_event_id
+                                                  and os2.standard_occupation_id = so2.standard_occupation_id
+                                           } == TRUE ) / count(*)
+from person as p, person as f, person m, parent_link as pf, parent_link as pm
+          occupation_event as oe, occupation_standardisation os, standard_occupation as so
+where p.person_id = pf.child_id, pf.parent_id = f.id, 
+            p.person_id = pm.child_id, pm.parent_id = m.id,
+            pf.parent_role='father' and pm.parent_role='mother';",1,Schema B,"Schema B felt like a sweet spot. It was not as vague as A and not as complicated as C in terms of connecting tables. I found that in schema B, we did not need to connect too many tables, but also enough queries are still expressible. ",Schema A,"Honestly I'm torn between choosing A or C. But I had a more difficult time formulating queries for A than for C. Reason being, schema A felt really out of place, it looked very simple on the outside but while querying I felt like a few things were missing in my understanding. For a person that queries regularly I feel that schema C may not look as difficult as it was for me, even though the queries may be a bit longer, there was more clarity of information in C.",This was an interesting experiment!
+18/06/2026 16:34:20,2,A little,"SELECT COUNT(*) AS individuals_with_no_occupation
+FROM person AS p
+WHERE NO EXIST (
+    SELECT 1
+    FROM occupation AS o
+    WHERE o.person_id = p.person_id
+      AND o.occupation_raw IS NOT NULL
+      AND o.occupation_raw NOT IN ('Geen', 'Zonder')
+);",5,"SELECT COUNT(*) AS individuals_with_no_death_date
+FROM person AS p
+WHERE p.odatum IS NULL
+   OR p.odatum = 0
+   OR p.odatum = '';",3,"SELECT 
+    p.sexe AS gender,
+    AVG(YEAR(m.hdatum) - YEAR(p.gdatum)) AS average_age_at_marriage
+FROM person AS p
+JOIN marriage AS m
+    ON p.idperson = m.idman 
+    OR p.idperson = m.idvrouw
+WHERE p.gdatum IS NO NULL
+  AND p.gdatum <>0
+  AND m.hdatum IS NO NULL
+  AND m.hdatum <> 0
+GROUP BY p.sexe;",2,"SELECT 
+    AVG(YEAR(p.odatum) - YEAR(p.gdatum)) AS average_age_at_death
+FROM person AS p
+WHERE p.idvader = 0
+  AND p.idmoeder = 0
+  AND p.odatum IS NOT NULL;",3,"SELECT
+    100.0 * SUM(
+        CASE 
+            WHEN child_occ.st = father_occ.st 
+              OR child_occ.st = mother_occ.st
+            THEN 1 ELSE 0
+        END
+    ) / COUNT(*) AS percentage_same_occupation
+FROM person AS child
+JOIN occupation AS child_occ
+    ON child.idperson = child_occ.idperson
+LEFT JOIN occupation AS father_occ
+    ON child.idvader = father_occ.idperson
+LEFT JOIN occupation AS mother_occ
+    ON child.idmoeder = mother_occ.idperson
+WHERE child_occ.st IS NOT NULL
+  AND (father_occ.st IS NOT NULL OR mother_occ.st IS NOT NULL);",2,"SELECT
+    100.0 * SUM(
+        CASE
+            WHEN co.standardoccupationid = fo.standardoccupationid
+              OR co.standardoccupationid = mo.standardoccupationid
+            THEN 1 ELSE 0
+        END
+    ) / COUNT(*) AS percentage_same_occupation
+FROM person AS child
+JOIN occupation AS co
+    ON child.personid = co.personid
+LEFT JOIN parentalstatus AS ps
+    ON child.personid = ps.personid
+LEFT JOIN occupation AS fo
+    ON ps.fatherid = fo.personid
+LEFT JOIN occupation AS mo
+    ON ps.motherid = mo.personid
+WHERE co.occupationstatus = 'recorded';",2,"SELECT COUNT(*) AS people_without_death_date
+FROM persondeath
+WHERE deathdatestatus <> recorded",5,"SELECT
+    p.sexe AS gender,
+    AVG(m.marriageyear - pb.birthyear) AS average_age_at_marriage
+FROM person AS p
+JOIN mariage AS m
+    ON p.personid = m.husbandid
+    OR p.personid = m.wifeid
+JOIN personbirth AS pb
+    ON p.personid = pb.personid
+WHERE pb.birthdatestatus = record
+  AND m.marriagedatestatus = record
+GROUP BY p.sex",2,"FROM people
+KEEP people where father is not recorded
+AND mother is not recorded
+AND birth date is recorded
+AND death date is recorded
+
+average age at death =
+    average(death year - birth year)",5,"FROM children
+KEEP children with recorded occupation
+KEEP children with at least one parent with recorded occupation
+
+same occupation =
+    child standard occupation = father standard occupation
+    OR child standard occupation = mother standard occupation
+
+percentage =
+    count(children with same occupation)
+    / count(children with recorded occupation and parent occupation)
+    * 100",4,"SELECT COUNT(DISTINCT personid)
+FROM occupation_status
+WHERE occupationstatus <> 'recorded';",7,"SELECT COUNT(DISTINCT personid)
+FROM deathdate_status
+WHERE deathdatestatus <> 'recorded';",6,"SELECT
+    p.gender,
+    AVG(marriage_year - birth_year) AS average_age_at_marriage
+FROM person p
+JOIN birthdate b ON p.personid = b.personid
+JOIN marriage_partner mp ON p.personid = mp.personid
+JOIN marriage_date m ON mp.marriageid = m.marriageid
+WHERE birth date is recorded
+  AND marriage date is recorded
+GROUP BY p.gender;",5,"SELECT AVG(death_year - birth_year) AS average_age_at_death
+FROM person p
+JOIN birthdate b ON p.personid = b.personid
+JOIN deathdate d ON p.personid = d.personid
+JOIN parent_link_status ps ON p.personid = ps.childid
+WHERE father is not recorded
+  AND mother is not recorded
+  AND birth date is recorded
+  AND death date is recorded;",4,"SELECT
+    100.0 * COUNT(children where child occupation = father occupation
+                 OR child occupation = mother occupation)
+    / COUNT(children with known occupation and at least one parent occupation)
+    AS percentage_same_occupation
+FROM child occupations
+JOIN parent links
+JOIN parent occupations;",4,Schema B,most information was in main tables,Schema A,much missing info in different ways,
+19/06/2026 11:29:18,2,A little,"
+SELECT COUNT(DISTINCT p.id)
+FROM person p
+LEFT JOIN beroep b ON p.id = b.id
+WHERE b.id IS NULL
+   OR b.beroep IN ('Geen', 'Zonder');
+
+",5,"
+SELECT COUNT(*)
+FROM person
+WHERE odatum IS NULL
+   OR odatum = 0;
+
+",6,"
+SELECT p.sexe,
+       AVG(YEAR(m.hdatum) - YEAR(p.gdatum)) AS avg_age
+FROM huwelijk m
+JOIN person p ON p.id = m.id_man OR p.id = m.id_vrouw
+WHERE p.gdatum IS NOT NULL
+  AND m.hdatum IS NOT NULL
+GROUP BY p.sexe;
+",4,"
+SELECT AVG(YEAR(p.odatum) - YEAR(p.gdatum)) AS avg_age_death
+FROM person p
+WHERE p.id_vader = 0
+  AND p.id_moeder = 0
+  AND p.gdatum IS NOT NULL
+  AND p.odatum IS NOT NULL;
+",4,"
+SELECT 
+  COUNT(DISTINCT c.id) * 100.0 / COUNT(DISTINCT c.id) AS percentage
+FROM person c
+JOIN beroep cb ON c.id = cb.id
+JOIN stberoep sc ON cb.idberoep = sc.id
+JOIN person p ON p.id IN (c.id_vader, c.id_moeder)
+JOIN beroep pb ON p.id = pb.id
+JOIN stberoep sp ON pb.idberoep = sp.id
+WHERE sc.st_beroep = sp.st_beroep;
+",3,"
+SELECT COUNT(DISTINCT p.person_id)
+FROM person p
+LEFT JOIN occupation o ON p.person_id = o.person_id
+WHERE o.occupation_status <> 'recorded'
+   OR o.occupation_id IS NULL;
+",4,"
+SELECT COUNT(*)
+FROM person_death
+WHERE death_date_status <> 'recorded'
+   OR death_date_precision <> 'complete';
+",4,"
+SELECT p.sexe,
+       AVG(m.marriage_year - b.birth_year) AS avg_age
+FROM marriage m
+JOIN person p ON (p.person_id = m.husband_id OR p.person_id = m.wife_id)
+JOIN person_birth b ON p.person_id = b.person_id
+WHERE b.birth_date_status = 'recorded'
+  AND m.marriage_date_status = 'recorded'
+GROUP BY p.sexe;
+",3,"
+SELECT AVG(d.death_year - b.birth_year) AS avg_age_death
+FROM person p
+JOIN parental_status ps ON p.person_id = ps.person_id
+JOIN person_birth b ON p.person_id = b.person_id
+JOIN person_death d ON p.person_id = d.person_id
+WHERE ps.father_status <> 'recorded'
+  AND ps.mother_status <> 'recorded'
+  AND b.birth_date_status = 'recorded'
+  AND d.death_date_status = 'recorded';
+",2,"WITH valid_children AS (
+  SELECT c.person_id
+  FROM person c
+  JOIN occupation co ON c.person_id = co.person_id
+  JOIN occupation po ON po.person_id IN (ps.father_id, ps.mother_id)
+  JOIN parental_status ps ON c.person_id = ps.person_id
+  WHERE co.occupation_status = 'recorded'
+    AND po.occupation_status = 'recorded'
+),
+matches AS (
+  SELECT DISTINCT c.person_id
+  FROM person c
+  JOIN occupation co ON c.person_id = co.person_id
+  JOIN parental_status ps ON c.person_id = ps.person_id
+  JOIN occupation po ON po.person_id IN (ps.father_id, ps.mother_id)
+  WHERE co.standard_occupation_id = po.standard_occupation_id
+)
+SELECT COUNT(matches.person_id)*100.0 / COUNT(valid_children.person_id)
+FROM valid_children
+LEFT JOIN matches ON valid_children.person_id = matches.person_id;",1,"
+SELECT COUNT(DISTINCT p.person_id)
+FROM person p
+LEFT JOIN occupation_event oe ON p.person_id = oe.person_id
+LEFT JOIN occupation_value_status ovs 
+       ON oe.occupation_event_id = ovs.occupation_event_id
+WHERE oe.occupation_event_id IS NULL
+   OR ovs.occupation_status <> 'recorded';
+",4,"
+SELECT COUNT(DISTINCT person_id)
+FROM person_death_date_status
+WHERE death_date_status <> 'recorded'
+   OR date_precision <> 'complete';
+",5,"
+SELECT p.sexe,
+       AVG(YEAR(md.date_parsed) - YEAR(bd.birth_date_parsed)) AS avg_age
+FROM marriage_partner mp
+JOIN person p ON mp.person_id = p.person_id
+JOIN marriage_date md ON mp.marriage_id = md.marriage_id
+JOIN person_birth_date bd ON p.person_id = bd.person_id
+WHERE md.date_parsed IS NOT NULL
+  AND bd.birth_date_parsed IS NOT NULL
+GROUP BY p.sexe;
+",2,"
+SELECT AVG(YEAR(dd.death_date_parsed) - YEAR(bd.birth_date_parsed)) AS avg_age
+FROM person p
+JOIN person_birth_date bd ON p.person_id = bd.person_id
+JOIN person_death_date dd ON p.person_id = dd.person_id
+WHERE p.person_id NOT IN (
+    SELECT child_id FROM parent_link
+)
+AND bd.birth_date_parsed IS NOT NULL
+AND dd.death_date_parsed IS NOT NULL;
+",2,"WITH child_occ AS (
+  SELECT oe.person_id, os.standard_occupation_id
+  FROM occupation_event oe
+  JOIN occupation_standardisation os 
+       ON oe.occupation_event_id = os.occupation_event_id
+),
+parent_occ AS (
+  SELECT pl.child_id, os.standard_occupation_id
+  FROM parent_link pl
+  JOIN occupation_event oe ON pl.parent_id = oe.person_id
+  JOIN occupation_standardisation os 
+       ON oe.occupation_event_id = os.occupation_event_id
+),
+matches AS (
+  SELECT DISTINCT c.person_id
+  FROM child_occ c
+  JOIN parent_occ p ON c.person_id = p.child_id
+  WHERE c.standard_occupation_id = p.standard_occupation_id
+),
+valid_children AS (
+  SELECT DISTINCT child_id
+  FROM parent_occ
+)
+SELECT COUNT(matches.person_id) * 100.0 / COUNT(valid_children.child_id)
+FROM valid_children
+LEFT JOIN matches 
+  ON valid_children.child_id = matches.person_id;
+",1,Schema A,"Becuase there are more object per one table. And even in cases when I need several data columns, I don't necessarily have to connect too many tables.",Schema C,"This schema has clearer structure, and meaning of each table, as for me. However, this fact does not make it easy to use: The more data columns I need - the more connections I have to make, which is consuming of cognitive capability, since I have to keep track of all tables. Moreover, when I need columns of tables separated by others - makes the connection even harder and lengthier.",Good luck!!

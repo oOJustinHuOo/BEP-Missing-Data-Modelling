@@ -1,0 +1,3 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q8,baseline_aware,avg_age_at_death_years,no_usable_recorded_parents_valid_dates,,66.694623,
+Q8,baseline_aware,persons_used,no_usable_recorded_parents_valid_dates,,197,

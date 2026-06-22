@@ -1,0 +1,4 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q10,baseline_aware,children_considered,recorded_parents_and_standardised_occupations,,6283,
+Q10,baseline_aware,children_same_as_parent,recorded_parents_and_standardised_occupations,,1482,
+Q10,baseline_aware,percentage_same_as_parent,recorded_parents_and_standardised_occupations,,23.587458,

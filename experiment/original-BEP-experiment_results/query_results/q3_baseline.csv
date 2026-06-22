@@ -1,0 +1,2 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q3,baseline,persons_without_valid_death_date,safe_yyyymmdd_is_null,,14274,

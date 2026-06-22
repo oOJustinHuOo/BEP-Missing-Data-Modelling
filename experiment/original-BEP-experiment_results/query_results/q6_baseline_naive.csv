@@ -1,0 +1,5 @@
+qid,variant,metric,dimension1,dimension2,value_numeric,value_text
+Q6,baseline_naive,avg_age_at_marriage_years,M,,30.525718,
+Q6,baseline_naive,avg_age_at_marriage_years,V,,28.491617,
+Q6,baseline_naive,persons_used,M,,1672,
+Q6,baseline_naive,persons_used,V,,1670,
