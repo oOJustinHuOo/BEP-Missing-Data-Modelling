@@ -48,7 +48,7 @@ BEP_missing-values/
 These representations are compared through query results, query performance, storage size and interpretability.
 
 ## Requirements
-- Python 3
+- Python 3.8 or newer
 - PostgreSQL
 - `psql.exe`
 - Python packages:
