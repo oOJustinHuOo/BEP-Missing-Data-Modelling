@@ -28,9 +28,15 @@ BEP_missing-values/
    ├─ eindhoven_experiment_queries.sql
    ├─ run_eindhoven_benchmarks.py
    ├─ experiment_results/
+   ├─ original-BEP-experiment_results/
    └─ visualisations/
       ├─ visualisations.py
-      └─ visualise_interpretability_results.py
+      ├─ visualise_interpretability_results.py
+      ├─ interpretability_figures/
+      ├─ main_figures/
+      ├─ original-BEP-interpretability_figures/
+      └─ original-BEP-main_figures/
+
 ```
 
 ## Difference between the schemas:
@@ -97,7 +103,7 @@ What does this do?
 2. It loads the baseline schema into PostgreSQL.
 3. It creates and loads the Option 1 schema.
 4. It creates and loads the Option 2 schema.
-5. It runs the benchmark queries, which should take rougly 25 minutes for the current settings. 
+5. It runs the benchmark queries, which should take rougly 55 minutes for the current settings. 
 6. It creates the benchmark and figures.
 
 `main.py` can only be run from the project root
@@ -106,11 +112,11 @@ What does this do?
 The runs are controlled in `main.py`:
 
 ```python
-BENCHMARK_REPEATS = "1"
-BENCHMARK_WARMUPS = "1"
+BENCHMARK_REPEATS = "2"
+BENCHMARK_WARMUPS = "2"
 ```
 
-These values are useful for quick test runs. For the actual experiment, use:
+These values are useful for quick test runs, always set repeats > 1, otherwise results are very inaccurate. For the actual experiment, use:
 
 ```python
 BENCHMARK_REPEATS = "100"

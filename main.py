@@ -8,8 +8,8 @@ SCHEMA_DIR = r"./parsers"
 PSQL = Path(r"C:/Program Files/PostgreSQL/18/bin/psql.exe")
 DB_NAME = "eindhoven_dataset"
 DB_USER = "postgres"
-BENCHMARK_REPEATS = "1" # In the actual experiment the runs were 100
-BENCHMARK_WARMUPS = "1" # In the actual experiment the warmups were 2
+BENCHMARK_REPEATS = "2" # In the actual experiment the runs were 100
+BENCHMARK_WARMUPS = "2" # In the actual experiment the warmups were 2
 
 
 def run_command(command, env):
